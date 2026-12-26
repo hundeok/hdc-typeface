@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="otilde" format="2">
+  <advance width="790"/>
+  <unicode hex="00F5"/>
+  <outline>
+    <contour>
+      <point x="28" y="300" type="line"/>
+      <point x="300" y="28" type="line"/>
+      <point x="572" y="300" type="line"/>
+      <point x="300" y="572" type="line"/>
+    </contour>
+    <contour>
+      <point x="300" y="488" type="line"/>
+      <point x="488" y="300" type="line"/>
+      <point x="300" y="112" type="line"/>
+      <point x="112" y="300" type="line"/>
+    </contour>
+    <contour>
+      <point x="157" y="739" type="line"/>
+      <point x="248" y="814" type="line"/>
+      <point x="348" y="714" type="line"/>
+      <point x="477" y="819" type="line"/>
+      <point x="443" y="861" type="line"/>
+      <point x="352" y="786" type="line"/>
+      <point x="252" y="886" type="line"/>
+      <point x="123" y="781" type="line"/>
+    </contour>
+  </outline>
+</glyph>

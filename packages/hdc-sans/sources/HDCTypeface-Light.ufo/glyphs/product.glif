@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="product" format="2">
+  <advance width="830"/>
+  <unicode hex="220F"/>
+  <outline>
+    <contour>
+      <point x="40" y="910" type="line"/>
+      <point x="600" y="910" type="line"/>
+      <point x="600" y="970" type="line"/>
+      <point x="40" y="970" type="line"/>
+    </contour>
+    <contour>
+      <point x="130" y="940" type="line"/>
+      <point x="130" y="0" type="line"/>
+      <point x="190" y="0" type="line"/>
+      <point x="190" y="940" type="line"/>
+    </contour>
+    <contour>
+      <point x="450" y="940" type="line"/>
+      <point x="450" y="0" type="line"/>
+      <point x="510" y="0" type="line"/>
+      <point x="510" y="940" type="line"/>
+    </contour>
+  </outline>
+</glyph>

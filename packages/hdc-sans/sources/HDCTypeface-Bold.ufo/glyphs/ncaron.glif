@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="ncaron" format="2">
+  <advance width="705"/>
+  <unicode hex="0148"/>
+  <outline>
+    <contour>
+      <point x="-18" y="600" type="line"/>
+      <point x="-18" y="0" type="line"/>
+      <point x="118" y="0" type="line"/>
+      <point x="118" y="600" type="line"/>
+    </contour>
+    <contour>
+      <point x="-75" y="600" type="line"/>
+      <point x="394" y="0" type="line"/>
+      <point x="566" y="0" type="line"/>
+      <point x="50" y="660" type="line"/>
+    </contour>
+    <contour>
+      <point x="94" y="829" type="line"/>
+      <point x="270" y="628" type="line"/>
+      <point x="446" y="829" type="line"/>
+      <point x="374" y="891" type="line"/>
+      <point x="270" y="772" type="line"/>
+      <point x="166" y="891" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="dollar" format="2">
+  <advance width="725"/>
+  <unicode hex="0024"/>
+  <outline>
+    <contour>
+      <point x="493" y="829" type="line"/>
+      <point x="271" y="953" type="line"/>
+      <point x="-22" y="690" type="line"/>
+      <point x="381" y="327" type="line"/>
+      <point x="268" y="214" type="line"/>
+      <point x="133" y="289" type="line"/>
+      <point x="67" y="171" type="line"/>
+      <point x="292" y="46" type="line"/>
+      <point x="579" y="333" type="line"/>
+      <point x="182" y="690" type="line"/>
+      <point x="289" y="787" type="line"/>
+      <point x="427" y="711" type="line"/>
+    </contour>
+    <contour>
+      <point x="212" y="1040" type="line"/>
+      <point x="212" y="-40" type="line"/>
+      <point x="348" y="-40" type="line"/>
+      <point x="348" y="1040" type="line"/>
+    </contour>
+  </outline>
+</glyph>

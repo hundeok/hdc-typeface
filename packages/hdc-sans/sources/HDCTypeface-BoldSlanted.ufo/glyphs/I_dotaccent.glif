@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Idotaccent" format="2">
+  <advance width="365"/>
+  <unicode hex="0130"/>
+  <outline>
+    <contour>
+      <point x="160" y="600" type="line"/>
+      <point x="32" y="0" type="line"/>
+      <point x="168" y="0" type="line"/>
+      <point x="296" y="600" type="line"/>
+    </contour>
+    <contour>
+      <point x="195" y="800" type="line"/>
+      <point x="254" y="725" type="line"/>
+      <point x="345" y="800" type="line"/>
+      <point x="286" y="875" type="line"/>
+    </contour>
+  </outline>
+</glyph>

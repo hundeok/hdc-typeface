@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="pi" format="2">
+  <advance width="805"/>
+  <unicode hex="03C0"/>
+  <outline>
+    <contour>
+      <point x="20" y="482" type="line"/>
+      <point x="620" y="482" type="line"/>
+      <point x="620" y="618" type="line"/>
+      <point x="20" y="618" type="line"/>
+    </contour>
+    <contour>
+      <point x="112" y="550" type="line"/>
+      <point x="112" y="0" type="line"/>
+      <point x="248" y="0" type="line"/>
+      <point x="248" y="550" type="line"/>
+    </contour>
+    <contour>
+      <point x="392" y="550" type="line"/>
+      <point x="392" y="0" type="line"/>
+      <point x="528" y="0" type="line"/>
+      <point x="528" y="550" type="line"/>
+    </contour>
+  </outline>
+</glyph>

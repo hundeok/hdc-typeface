@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Obreve" format="2">
+  <advance width="790"/>
+  <unicode hex="014E"/>
+  <outline>
+    <contour>
+      <point x="28" y="300" type="line"/>
+      <point x="300" y="28" type="line"/>
+      <point x="572" y="300" type="line"/>
+      <point x="300" y="572" type="line"/>
+    </contour>
+    <contour>
+      <point x="300" y="488" type="line"/>
+      <point x="488" y="300" type="line"/>
+      <point x="300" y="112" type="line"/>
+      <point x="112" y="300" type="line"/>
+    </contour>
+    <contour>
+      <point x="133" y="860" type="line"/>
+      <point x="133" y="762" type="line"/>
+      <point x="300" y="691" type="line"/>
+      <point x="467" y="762" type="line"/>
+      <point x="467" y="860" type="line"/>
+      <point x="413" y="860" type="line"/>
+      <point x="413" y="798" type="line"/>
+      <point x="300" y="749" type="line"/>
+      <point x="187" y="798" type="line"/>
+      <point x="187" y="860" type="line"/>
+    </contour>
+  </outline>
+</glyph>

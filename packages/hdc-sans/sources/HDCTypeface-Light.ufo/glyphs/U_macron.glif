@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Umacron" format="2">
+  <advance width="750"/>
+  <unicode hex="016A"/>
+  <outline>
+    <contour>
+      <point x="20" y="600" type="line"/>
+      <point x="20" y="205" type="line"/>
+      <point x="280" y="2" type="line"/>
+      <point x="540" y="205" type="line"/>
+      <point x="540" y="600" type="line"/>
+      <point x="480" y="600" type="line"/>
+      <point x="480" y="235" type="line"/>
+      <point x="280" y="78" type="line"/>
+      <point x="80" y="235" type="line"/>
+      <point x="80" y="600" type="line"/>
+    </contour>
+    <contour>
+      <point x="130" y="773" type="line"/>
+      <point x="430" y="773" type="line"/>
+      <point x="430" y="827" type="line"/>
+      <point x="130" y="827" type="line"/>
+    </contour>
+  </outline>
+</glyph>

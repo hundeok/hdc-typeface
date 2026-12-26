@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>HDC Typeface v5.0 — 2-Axis Variable Font Studio</title><link rel="stylesheet" href="hdc-sans.css">
+<style>
+*{box-sizing:border-box}body{margin:0;padding:40px 24px 80px;background:var(--bg,#000);color:var(--fg,#fff);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;transition:.2s}
+body.light{--bg:#fff;--fg:#000;--muted:#666;--border:#e5e5e5;--card:#f7f7f7}body:not(.light){--bg:#000;--fg:#fff;--muted:#888;--border:#242424;--card:#0c0c0c}
+.wrap{max-width:1120px;margin:0 auto}header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--border);padding-bottom:16px;margin-bottom:24px;flex-wrap:wrap;gap:12px}
+h1{font-size:13px;letter-spacing:.16em;text-transform:uppercase;margin:0;color:var(--muted);font-weight:500}
+.bar,.presets{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-bottom:18px}
+.bar{background:var(--card);border:1px solid var(--border);padding:16px 20px;border-radius:8px;font-size:13px}
+button{background:transparent;color:var(--fg);border:1px solid var(--border);padding:6px 12px;border-radius:5px;cursor:pointer;font-size:12px}
+button.active{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+#preview{width:100%;min-height:220px;background:transparent;color:var(--fg);border:1px dashed var(--border);border-radius:8px;padding:38px 24px;font-family:'HDC Typeface',sans-serif;font-size:88px;line-height:1.4;outline:none;text-align:center;font-kerning:normal;font-feature-settings:"kern" 1}
+.sec{font-size:11px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;margin:28px 0 10px}
+.waterfall{display:grid;gap:10px;background:var(--card);border:1px solid var(--border);padding:20px 24px;border-radius:8px}
+.wf-row{font-family:'HDC Typeface',sans-serif;font-size:44px;display:flex;align-items:baseline;gap:18px}
+.wf-lbl{font-family:ui-monospace,monospace;font-size:11px;color:var(--muted);min-width:130px}
+</style></head><body><div class="wrap">
+<header><h1>HDC Type System · Pillar 1 · 2-Axis Variable Font (wght 300–700 · slnt -12°–0°)</h1><button id="th">Light Theme</button></header>
+<div class="bar">
+  <label>Weight (wght) <input type="range" id="wg" min="300" max="700" value="400"> <b id="wgv">400</b></label>
+  <label>Slant (slnt) <input type="range" id="sl" min="-12" max="0" step="0.5" value="0"> <b id="slv">0°</b></label>
+  <label>Size <input type="range" id="sz" min="24" max="160" value="88"> <b id="szv">88px</b></label>
+  <label>Tracking <input type="range" id="tr" min="-0.08" max="0.3" step="0.01" value="0"> <b id="trv">0em</b></label>
+  <button id="anim">Animate Axes</button>
+</div>
+<textarea id="preview" spellcheck="false">hdc company</textarea>
+<div class="presets">
+  <button onclick="setInst(300,0)">Light</button><button onclick="setInst(400,0)">Regular</button><button onclick="setInst(500,0)">Medium</button><button onclick="setInst(600,0)">SemiBold</button><button onclick="setInst(700,0)">Bold</button>
+  <button onclick="setInst(400,-12)">Slanted</button><button onclick="setInst(700,-12)">Bold Slanted</button>
+</div>
+<div class="sec">Continuous Interpolation Waterfall</div>
+<div class="waterfall">
+  <div class="wf-row" style="font-variation-settings:'wght' 300,'slnt' 0"><span class="wf-lbl">300 / 0°</span>hdc company · café · ₩50,000</div>
+  <div class="wf-row" style="font-variation-settings:'wght' 400,'slnt' 0"><span class="wf-lbl">400 / 0°</span>hdc company · café · ₩50,000</div>
+  <div class="wf-row" style="font-variation-settings:'wght' 500,'slnt' 0"><span class="wf-lbl">500 / 0°</span>hdc company · café · ₩50,000</div>
+  <div class="wf-row" style="font-variation-settings:'wght' 600,'slnt' 0"><span class="wf-lbl">600 / 0°</span>hdc company · café · ₩50,000</div>
+  <div class="wf-row" style="font-variation-settings:'wght' 700,'slnt' 0"><span class="wf-lbl">700 / 0°</span>hdc company · café · ₩50,000</div>
+  <div class="wf-row" style="font-variation-settings:'wght' 500,'slnt' -12"><span class="wf-lbl">500 / -12°</span>hdc company · café · ₩50,000</div>
+</div>
+</div><script>
+const p=document.getElementById('preview');let raf=null,t=0;
+function apply(){p.style.fontVariationSettings=`'wght' ${wg.value}, 'slnt' ${sl.value}`;wgv.textContent=wg.value;slv.textContent=sl.value+'°';p.style.fontSize=sz.value+'px';szv.textContent=sz.value+'px';p.style.letterSpacing=tr.value+'em';trv.textContent=tr.value+'em';}
+[wg,sl,sz,tr].forEach(el=>el.oninput=apply);
+function setInst(w,s){wg.value=w;sl.value=s;apply();}
+anim.onclick=()=>{if(raf){cancelAnimationFrame(raf);raf=null;anim.classList.remove('active');return;}anim.classList.add('active');function loop(){t+=0.03;wg.value=Math.round(500+200*Math.sin(t));sl.value=(Math.sin(t*0.7)*6-6).toFixed(1);apply();raf=requestAnimationFrame(loop);}loop();};
+th.onclick=()=>{document.body.classList.toggle('light');th.textContent=document.body.classList.contains('light')?'Dark Theme':'Light Theme';};
+apply();
+</script></body></html>

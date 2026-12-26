@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Atilde" format="2">
+  <advance width="790"/>
+  <unicode hex="00C3"/>
+  <outline>
+    <contour>
+      <point x="97" y="0" type="line"/>
+      <point x="392" y="386" type="line"/>
+      <point x="523" y="0" type="line"/>
+      <point x="637" y="0" type="line"/>
+      <point x="436" y="594" type="line"/>
+      <point x="-17" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="325" y="711" type="line"/>
+      <point x="423" y="779" type="line"/>
+      <point x="502" y="679" type="line"/>
+      <point x="662" y="791" type="line"/>
+      <point x="626" y="849" type="line"/>
+      <point x="529" y="781" type="line"/>
+      <point x="450" y="881" type="line"/>
+      <point x="289" y="769" type="line"/>
+    </contour>
+  </outline>
+</glyph>

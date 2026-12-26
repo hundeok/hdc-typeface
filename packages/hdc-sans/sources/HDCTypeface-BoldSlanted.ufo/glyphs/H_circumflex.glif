@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Hcircumflex" format="2">
+  <advance width="785"/>
+  <unicode hex="0124"/>
+  <outline>
+    <contour>
+      <point x="195" y="1000" type="line"/>
+      <point x="-18" y="0" type="line"/>
+      <point x="118" y="0" type="line"/>
+      <point x="331" y="1000" type="line"/>
+    </contour>
+    <contour>
+      <point x="105" y="0" type="line"/>
+      <point x="383" y="352" type="line"/>
+      <point x="502" y="0" type="line"/>
+      <point x="658" y="0" type="line"/>
+      <point x="445" y="628" type="line"/>
+      <point x="87" y="176" type="line"/>
+    </contour>
+    <contour>
+      <point x="407" y="1089" type="line"/>
+      <point x="537" y="1208" type="line"/>
+      <point x="616" y="1089" type="line"/>
+      <point x="700" y="1151" type="line"/>
+      <point x="567" y="1352" type="line"/>
+      <point x="349" y="1151" type="line"/>
+    </contour>
+  </outline>
+</glyph>

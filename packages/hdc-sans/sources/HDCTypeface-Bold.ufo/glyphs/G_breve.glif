@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Gbreve" format="2">
+  <advance width="765"/>
+  <unicode hex="011E"/>
+  <outline>
+    <contour>
+      <point x="-36" y="300" type="line"/>
+      <point x="300" y="-36" type="line"/>
+      <point x="636" y="300" type="line"/>
+      <point x="300" y="636" type="line"/>
+    </contour>
+    <contour>
+      <point x="300" y="444" type="line"/>
+      <point x="444" y="300" type="line"/>
+      <point x="300" y="156" type="line"/>
+      <point x="156" y="300" type="line"/>
+    </contour>
+    <contour>
+      <point x="472" y="300" type="line"/>
+      <point x="472" y="-151" type="line"/>
+      <point x="350" y="-266" type="line"/>
+      <point x="227" y="-150" type="line"/>
+      <point x="133" y="-250" type="line"/>
+      <point x="350" y="-454" type="line"/>
+      <point x="608" y="-209" type="line"/>
+      <point x="608" y="300" type="line"/>
+    </contour>
+    <contour>
+      <point x="115" y="860" type="line"/>
+      <point x="115" y="750" type="line"/>
+      <point x="300" y="671" type="line"/>
+      <point x="485" y="750" type="line"/>
+      <point x="485" y="860" type="line"/>
+      <point x="395" y="860" type="line"/>
+      <point x="395" y="810" type="line"/>
+      <point x="300" y="769" type="line"/>
+      <point x="205" y="810" type="line"/>
+      <point x="205" y="860" type="line"/>
+    </contour>
+  </outline>
+</glyph>

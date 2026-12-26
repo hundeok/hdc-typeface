@@ -1,0 +1,115 @@
+{
+  "system": "HDC Type System",
+  "version": "1.0.0",
+  "foundry": "HDC Company",
+  "website": "https://hdchq.com",
+  "repository": "https://github.com/hundeok/hdc-typeface",
+  "license": "OFL-1.1",
+  "reservedFontName": "HDC Typeface",
+  "metrics": {
+    "unitsPerEm": 1000,
+    "ascender": 1180,
+    "capHeight": 1000,
+    "xHeight": 600,
+    "baseline": 0,
+    "descender": -420,
+    "lineGap": 0,
+    "winAscent": 1380,
+    "winDescent": 460,
+    "useTypoMetrics": true,
+    "underlinePosition": -140
+  },
+  "geometry": {
+    "svgSpaceHeight": 100,
+    "svgToFontScale": 10.0,
+    "terminalRule": "flat_horizontal_cut_on_baseline_and_xheight",
+    "joinStyle": "miter",
+    "miterMaxRatio": 4.2,
+    "anglesDeg": {
+      "diagonalDiamondAndChevron": 45.0,
+      "signatureHDAndAV": 62.0,
+      "angularBowlBPQ": 33.0
+    },
+    "diamondDotRadiusSvg": 7.0
+  },
+  "axes": {
+    "wght": {
+      "name": "Weight",
+      "min": 300,
+      "default": 400,
+      "max": 700,
+      "masters": {
+        "300": {
+          "name": "Light",
+          "strokeWidthSvg": 6.0,
+          "halfWidthSvg": 3.0,
+          "fineMult": 0.8,
+          "dotScale": 0.8,
+          "rsbUpm": 190
+        },
+        "400": {
+          "name": "Regular",
+          "strokeWidthSvg": 10.0,
+          "halfWidthSvg": 5.0,
+          "fineMult": 1.0,
+          "dotScale": 1.0,
+          "rsbUpm": 170
+        },
+        "700": {
+          "name": "Bold",
+          "strokeWidthSvg": 13.6,
+          "halfWidthSvg": 6.8,
+          "fineMult": 1.18,
+          "dotScale": 1.16,
+          "rsbUpm": 165
+        }
+      },
+      "namedInstances": [
+        300,
+        400,
+        500,
+        600,
+        700
+      ]
+    },
+    "slnt": {
+      "name": "Slant",
+      "min": -12,
+      "default": 0,
+      "max": 0,
+      "shearFormula": "x_font_slanted = x_font + y_font * tan(-slnt_deg)"
+    }
+  },
+  "roadmapPackages": [
+    {
+      "pillar": 1,
+      "id": "hdc-sans",
+      "status": "completed",
+      "path": "packages/hdc-sans"
+    },
+    {
+      "pillar": 2,
+      "id": "hdc-hangul",
+      "status": "planned",
+      "path": "packages/hdc-hangul"
+    },
+    {
+      "pillar": 3,
+      "id": "hdc-mono",
+      "status": "planned",
+      "path": "packages/hdc-mono"
+    },
+    {
+      "pillar": 4,
+      "id": "hdc-stencil",
+      "status": "planned",
+      "path": "packages/hdc-stencil"
+    },
+    {
+      "pillar": 5,
+      "id": "hdc-icons",
+      "status": "planned",
+      "path": "packages/hdc-icons"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="infinity" format="2">
+  <advance width="1030"/>
+  <unicode hex="221E"/>
+  <outline>
+    <contour>
+      <point x="25" y="480" type="line"/>
+      <point x="240" y="217" type="line"/>
+      <point x="455" y="480" type="line"/>
+      <point x="240" y="743" type="line"/>
+    </contour>
+    <contour>
+      <point x="240" y="657" type="line"/>
+      <point x="385" y="480" type="line"/>
+      <point x="240" y="303" type="line"/>
+      <point x="95" y="480" type="line"/>
+    </contour>
+    <contour>
+      <point x="385" y="480" type="line"/>
+      <point x="600" y="217" type="line"/>
+      <point x="815" y="480" type="line"/>
+      <point x="600" y="743" type="line"/>
+    </contour>
+    <contour>
+      <point x="600" y="657" type="line"/>
+      <point x="745" y="480" type="line"/>
+      <point x="600" y="303" type="line"/>
+      <point x="455" y="480" type="line"/>
+    </contour>
+  </outline>
+</glyph>

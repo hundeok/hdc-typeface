@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Oslash" format="2">
+  <advance width="785"/>
+  <unicode hex="00D8"/>
+  <outline>
+    <contour>
+      <point x="48" y="300" type="line"/>
+      <point x="304" y="-26" type="line"/>
+      <point x="700" y="300" type="line"/>
+      <point x="443" y="626" type="line"/>
+    </contour>
+    <contour>
+      <point x="402" y="434" type="line"/>
+      <point x="508" y="300" type="line"/>
+      <point x="345" y="166" type="line"/>
+      <point x="240" y="300" type="line"/>
+    </contour>
+    <contour>
+      <point x="649" y="660" type="line"/>
+      <point x="29" y="0" type="line"/>
+      <point x="98" y="-60" type="line"/>
+      <point x="719" y="600" type="line"/>
+    </contour>
+  </outline>
+</glyph>

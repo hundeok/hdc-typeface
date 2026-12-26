@@ -1,0 +1,15 @@
+/* HDC Typeface v5.0 — 2-Axis Variable Font (wght 300-700, slnt -12..0) */
+@font-face {
+  font-family: 'HDC Typeface';
+  src: url('../fonts/variable/HDCTypeface[slnt,wght].woff2') format('woff2-variations'),
+       url('../fonts/variable/HDCTypeface[slnt,wght].woff2') format('woff2'),
+       url('../fonts/variable/HDCTypeface[slnt,wght].ttf') format('truetype');
+  font-weight: 300 700;
+  font-style: oblique 0deg 12deg;
+  font-display: swap;
+}
+.hdc-sans {
+  font-family: 'HDC Typeface', sans-serif;
+  font-kerning: normal;
+  font-feature-settings: "kern" 1;
+}

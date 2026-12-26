@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="ampersand" format="2">
+  <advance width="870"/>
+  <unicode hex="0026"/>
+  <outline>
+    <contour>
+      <point x="642" y="0" type="line"/>
+      <point x="336" y="717" type="line"/>
+      <point x="530" y="891" type="line"/>
+      <point x="634" y="760" type="line"/>
+      <point x="110" y="311" type="line"/>
+      <point x="285" y="29" type="line"/>
+      <point x="730" y="422" type="line"/>
+      <point x="698" y="458" type="line"/>
+      <point x="305" y="111" type="line"/>
+      <point x="182" y="309" type="line"/>
+      <point x="709" y="760" type="line"/>
+      <point x="545" y="969" type="line"/>
+      <point x="270" y="723" type="line"/>
+      <point x="578" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

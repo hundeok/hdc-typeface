@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="trademark" format="2">
+  <advance width="785"/>
+  <unicode hex="2122"/>
+  <outline>
+    <contour>
+      <point x="211" y="898" type="line"/>
+      <point x="451" y="898" type="line"/>
+      <point x="469" y="982" type="line"/>
+      <point x="229" y="982" type="line"/>
+    </contour>
+    <contour>
+      <point x="297" y="940" type="line"/>
+      <point x="238" y="660" type="line"/>
+      <point x="323" y="660" type="line"/>
+      <point x="382" y="940" type="line"/>
+    </contour>
+    <contour>
+      <point x="523" y="660" type="line"/>
+      <point x="552" y="800" type="line"/>
+      <point x="605" y="683" type="line"/>
+      <point x="708" y="800" type="line"/>
+      <point x="678" y="660" type="line"/>
+      <point x="763" y="660" type="line"/>
+      <point x="852" y="1080" type="line"/>
+      <point x="638" y="837" type="line"/>
+      <point x="527" y="1080" type="line"/>
+      <point x="438" y="660" type="line"/>
+    </contour>
+  </outline>
+</glyph>

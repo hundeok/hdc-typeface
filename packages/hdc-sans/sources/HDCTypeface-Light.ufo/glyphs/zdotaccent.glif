@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="zdotaccent" format="2">
+  <advance width="710"/>
+  <unicode hex="017C"/>
+  <outline>
+    <contour>
+      <point x="40" y="520" type="line"/>
+      <point x="414" y="520" type="line"/>
+      <point x="-26" y="20" type="line"/>
+      <point x="480" y="20" type="line"/>
+      <point x="480" y="80" type="line"/>
+      <point x="106" y="80" type="line"/>
+      <point x="546" y="580" type="line"/>
+      <point x="40" y="580" type="line"/>
+    </contour>
+    <contour>
+      <point x="208" y="800" type="line"/>
+      <point x="260" y="748" type="line"/>
+      <point x="312" y="800" type="line"/>
+      <point x="260" y="852" type="line"/>
+    </contour>
+  </outline>
+</glyph>

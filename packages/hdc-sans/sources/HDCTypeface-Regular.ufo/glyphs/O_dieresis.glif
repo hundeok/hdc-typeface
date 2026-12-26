@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Odieresis" format="2">
+  <advance width="770"/>
+  <unicode hex="00D6"/>
+  <outline>
+    <contour>
+      <point x="-1" y="300" type="line"/>
+      <point x="300" y="-1" type="line"/>
+      <point x="601" y="300" type="line"/>
+      <point x="300" y="601" type="line"/>
+    </contour>
+    <contour>
+      <point x="300" y="459" type="line"/>
+      <point x="459" y="300" type="line"/>
+      <point x="300" y="141" type="line"/>
+      <point x="141" y="300" type="line"/>
+    </contour>
+    <contour>
+      <point x="128" y="800" type="line"/>
+      <point x="190" y="738" type="line"/>
+      <point x="252" y="800" type="line"/>
+      <point x="190" y="862" type="line"/>
+    </contour>
+    <contour>
+      <point x="348" y="800" type="line"/>
+      <point x="410" y="738" type="line"/>
+      <point x="472" y="800" type="line"/>
+      <point x="410" y="862" type="line"/>
+    </contour>
+  </outline>
+</glyph>

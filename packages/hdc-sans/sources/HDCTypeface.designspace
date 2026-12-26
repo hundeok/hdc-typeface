@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="slnt" name="Slant" minimum="-12" maximum="0" default="0"/>
+    <axis tag="wght" name="Weight" minimum="300" maximum="700" default="400"/>
+  </axes>
+  <sources>
+    <source filename="HDCTypeface-Light.ufo" familyname="HDC Typeface" stylename="Light">
+      <location>
+        <dimension name="Slant" xvalue="0"/>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+    </source>
+    <source filename="HDCTypeface-Regular.ufo" familyname="HDC Typeface" stylename="Regular">
+      <lib copy="1"/>
+      <groups copy="1"/>
+      <features copy="1"/>
+      <info copy="1"/>
+      <location>
+        <dimension name="Slant" xvalue="0"/>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="HDCTypeface-Bold.ufo" familyname="HDC Typeface" stylename="Bold">
+      <location>
+        <dimension name="Slant" xvalue="0"/>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </source>
+    <source filename="HDCTypeface-LightSlanted.ufo" familyname="HDC Typeface" stylename="Light Slanted">
+      <location>
+        <dimension name="Slant" xvalue="-12"/>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+    </source>
+    <source filename="HDCTypeface-RegularSlanted.ufo" familyname="HDC Typeface" stylename="Slanted">
+      <location>
+        <dimension name="Slant" xvalue="-12"/>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="HDCTypeface-BoldSlanted.ufo" familyname="HDC Typeface" stylename="Bold Slanted">
+      <location>
+        <dimension name="Slant" xvalue="-12"/>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance name="HDCTypeface-Light" familyname="HDC Typeface" stylename="Light" postscriptfontname="HDCTypeface-Light">
+      <location>
+        <dimension name="Slant" xvalue="0"/>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+    </instance>
+    <instance name="HDCTypeface-Regular" familyname="HDC Typeface" stylename="Regular" postscriptfontname="HDCTypeface-Regular">
+      <location>
+        <dimension name="Slant" xvalue="0"/>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </instance>
+    <instance name="HDCTypeface-Medium" familyname="HDC Typeface" stylename="Medium" postscriptfontname="HDCTypeface-Medium">
+      <location>
+        <dimension name="Slant" xvalue="0"/>
+        <dimension name="Weight" xvalue="500"/>
+      </location>
+    </instance>
+    <instance name="HDCTypeface-SemiBold" familyname="HDC Typeface" stylename="SemiBold" postscriptfontname="HDCTypeface-SemiBold">
+      <location>
+        <dimension name="Slant" xvalue="0"/>
+        <dimension name="Weight" xvalue="600"/>
+      </location>
+    </instance>
+    <instance name="HDCTypeface-Bold" familyname="HDC Typeface" stylename="Bold" postscriptfontname="HDCTypeface-Bold">
+      <location>
+        <dimension name="Slant" xvalue="0"/>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </instance>
+    <instance name="HDCTypeface-LightSlanted" familyname="HDC Typeface" stylename="Light Slanted" postscriptfontname="HDCTypeface-LightSlanted">
+      <location>
+        <dimension name="Slant" xvalue="-12"/>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+    </instance>
+    <instance name="HDCTypeface-Slanted" familyname="HDC Typeface" stylename="Slanted" postscriptfontname="HDCTypeface-Slanted">
+      <location>
+        <dimension name="Slant" xvalue="-12"/>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </instance>
+    <instance name="HDCTypeface-MediumSlanted" familyname="HDC Typeface" stylename="Medium Slanted" postscriptfontname="HDCTypeface-MediumSlanted">
+      <location>
+        <dimension name="Slant" xvalue="-12"/>
+        <dimension name="Weight" xvalue="500"/>
+      </location>
+    </instance>
+    <instance name="HDCTypeface-SemiBoldSlanted" familyname="HDC Typeface" stylename="SemiBold Slanted" postscriptfontname="HDCTypeface-SemiBoldSlanted">
+      <location>
+        <dimension name="Slant" xvalue="-12"/>
+        <dimension name="Weight" xvalue="600"/>
+      </location>
+    </instance>
+    <instance name="HDCTypeface-BoldSlanted" familyname="HDC Typeface" stylename="Bold Slanted" postscriptfontname="HDCTypeface-BoldSlanted">
+      <location>
+        <dimension name="Slant" xvalue="-12"/>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>

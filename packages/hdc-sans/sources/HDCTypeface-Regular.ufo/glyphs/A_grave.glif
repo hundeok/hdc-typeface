@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Agrave" format="2">
+  <advance width="790"/>
+  <unicode hex="00C0"/>
+  <outline>
+    <contour>
+      <point x="97" y="0" type="line"/>
+      <point x="310" y="386" type="line"/>
+      <point x="523" y="0" type="line"/>
+      <point x="637" y="0" type="line"/>
+      <point x="310" y="594" type="line"/>
+      <point x="-17" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="182" y="852" type="line"/>
+      <point x="362" y="672" type="line"/>
+      <point x="418" y="728" type="line"/>
+      <point x="238" y="908" type="line"/>
+    </contour>
+  </outline>
+</glyph>

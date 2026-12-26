@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="utilde" format="2">
+  <advance width="750"/>
+  <unicode hex="0169"/>
+  <outline>
+    <contour>
+      <point x="148" y="600" type="line"/>
+      <point x="64" y="205" type="line"/>
+      <point x="280" y="2" type="line"/>
+      <point x="584" y="205" type="line"/>
+      <point x="668" y="600" type="line"/>
+      <point x="608" y="600" type="line"/>
+      <point x="530" y="235" type="line"/>
+      <point x="297" y="78" type="line"/>
+      <point x="130" y="235" type="line"/>
+      <point x="208" y="600" type="line"/>
+    </contour>
+    <contour>
+      <point x="294" y="739" type="line"/>
+      <point x="401" y="814" type="line"/>
+      <point x="480" y="714" type="line"/>
+      <point x="631" y="819" type="line"/>
+      <point x="606" y="861" type="line"/>
+      <point x="499" y="786" type="line"/>
+      <point x="420" y="886" type="line"/>
+      <point x="269" y="781" type="line"/>
+    </contour>
+  </outline>
+</glyph>

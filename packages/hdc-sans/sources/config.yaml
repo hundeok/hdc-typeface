@@ -1,0 +1,9 @@
+sources:
+  - HDCTypeface.designspace
+familyName: HDC Typeface
+buildVariable: true
+buildStatic: true
+buildTTF: true
+buildWebfont: true
+autohintTTF: false
+outputDir: ../fonts

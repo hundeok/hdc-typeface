@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="won" format="2">
+  <advance width="1030"/>
+  <unicode hex="20A9"/>
+  <outline>
+    <contour>
+      <point x="199" y="960" type="line"/>
+      <point x="203" y="-92" type="line"/>
+      <point x="552" y="572" type="line"/>
+      <point x="618" y="-92" type="line"/>
+      <point x="1069" y="960" type="line"/>
+      <point x="979" y="960" type="line"/>
+      <point x="676" y="252" type="line"/>
+      <point x="614" y="868" type="line"/>
+      <point x="291" y="252" type="line"/>
+      <point x="289" y="960" type="line"/>
+    </contour>
+    <contour>
+      <point x="136" y="544" type="line"/>
+      <point x="956" y="544" type="line"/>
+      <point x="971" y="616" type="line"/>
+      <point x="151" y="616" type="line"/>
+    </contour>
+    <contour>
+      <point x="80" y="284" type="line"/>
+      <point x="900" y="284" type="line"/>
+      <point x="916" y="356" type="line"/>
+      <point x="96" y="356" type="line"/>
+    </contour>
+  </outline>
+</glyph>

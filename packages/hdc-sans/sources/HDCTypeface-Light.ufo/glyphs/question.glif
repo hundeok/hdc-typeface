@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="question" format="2">
+  <advance width="730"/>
+  <unicode hex="003F"/>
+  <outline>
+    <contour>
+      <point x="101" y="738" type="line"/>
+      <point x="269" y="898" type="line"/>
+      <point x="420" y="739" type="line"/>
+      <point x="240" y="531" type="line"/>
+      <point x="240" y="280" type="line"/>
+      <point x="300" y="280" type="line"/>
+      <point x="300" y="509" type="line"/>
+      <point x="500" y="741" type="line"/>
+      <point x="271" y="982" type="line"/>
+      <point x="59" y="782" type="line"/>
+    </contour>
+    <contour>
+      <point x="214" y="70" type="line"/>
+      <point x="270" y="14" type="line"/>
+      <point x="326" y="70" type="line"/>
+      <point x="270" y="126" type="line"/>
+    </contour>
+  </outline>
+</glyph>

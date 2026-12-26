@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="aring" format="2">
+  <advance width="790"/>
+  <unicode hex="00E5"/>
+  <outline>
+    <contour>
+      <point x="97" y="0" type="line"/>
+      <point x="392" y="386" type="line"/>
+      <point x="523" y="0" type="line"/>
+      <point x="637" y="0" type="line"/>
+      <point x="436" y="594" type="line"/>
+      <point x="-17" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="328" y="780" type="line"/>
+      <point x="444" y="632" type="line"/>
+      <point x="624" y="780" type="line"/>
+      <point x="507" y="928" type="line"/>
+    </contour>
+    <contour>
+      <point x="487" y="832" type="line"/>
+      <point x="528" y="780" type="line"/>
+      <point x="465" y="728" type="line"/>
+      <point x="424" y="780" type="line"/>
+    </contour>
+  </outline>
+</glyph>

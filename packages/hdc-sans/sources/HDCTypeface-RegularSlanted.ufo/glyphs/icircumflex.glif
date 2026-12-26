@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="icircumflex" format="2">
+  <advance width="470"/>
+  <unicode hex="00EE"/>
+  <outline>
+    <contour>
+      <point x="228" y="600" type="line"/>
+      <point x="100" y="0" type="line"/>
+      <point x="200" y="0" type="line"/>
+      <point x="328" y="600" type="line"/>
+    </contour>
+    <contour>
+      <point x="226" y="717" type="line"/>
+      <point x="326" y="829" type="line"/>
+      <point x="379" y="717" type="line"/>
+      <point x="454" y="763" type="line"/>
+      <point x="356" y="971" type="line"/>
+      <point x="170" y="763" type="line"/>
+    </contour>
+  </outline>
+</glyph>

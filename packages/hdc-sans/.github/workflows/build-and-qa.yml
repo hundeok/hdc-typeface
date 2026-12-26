@@ -1,0 +1,23 @@
+name: Build HDC Sans Variable & FontBakery QA
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install gftools[qa] fontbakery[googlefonts]
+      - run: gftools builder packages/hdc-sans/sources/config.yaml
+      - continue-on-error: true
+        run: |
+          mkdir -p out/qa
+          fontbakery check-googlefonts "packages/hdc-sans/fonts/variable/HDCTypeface[slnt,wght].ttf" --html out/qa/fontbakery-vf.html --ghmarkdown out/qa/fontbakery-vf.md
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hdc-sans-vf-qa
+          path: out/qa/

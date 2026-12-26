@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="ibreve" format="2">
+  <advance width="470"/>
+  <unicode hex="012D"/>
+  <outline>
+    <contour>
+      <point x="228" y="600" type="line"/>
+      <point x="100" y="0" type="line"/>
+      <point x="200" y="0" type="line"/>
+      <point x="328" y="600" type="line"/>
+    </contour>
+    <contour>
+      <point x="186" y="860" type="line"/>
+      <point x="164" y="758" type="line"/>
+      <point x="294" y="677" type="line"/>
+      <point x="458" y="758" type="line"/>
+      <point x="480" y="860" type="line"/>
+      <point x="404" y="860" type="line"/>
+      <point x="392" y="802" type="line"/>
+      <point x="312" y="763" type="line"/>
+      <point x="249" y="802" type="line"/>
+      <point x="262" y="860" type="line"/>
+    </contour>
+  </outline>
+</glyph>

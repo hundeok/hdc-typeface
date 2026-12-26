@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="edieresis" format="2">
+  <advance width="770"/>
+  <unicode hex="00EB"/>
+  <outline>
+    <contour>
+      <point x="468" y="147" type="line"/>
+      <point x="308" y="76" type="line"/>
+      <point x="110" y="300" type="line"/>
+      <point x="301" y="516" type="line"/>
+      <point x="454" y="363" type="line"/>
+      <point x="131" y="259" type="line"/>
+      <point x="149" y="201" type="line"/>
+      <point x="566" y="337" type="line"/>
+      <point x="299" y="604" type="line"/>
+      <point x="30" y="300" type="line"/>
+      <point x="292" y="4" type="line"/>
+      <point x="492" y="93" type="line"/>
+    </contour>
+    <contour>
+      <point x="130" y="800" type="line"/>
+      <point x="180" y="750" type="line"/>
+      <point x="230" y="800" type="line"/>
+      <point x="180" y="850" type="line"/>
+    </contour>
+    <contour>
+      <point x="350" y="800" type="line"/>
+      <point x="400" y="750" type="line"/>
+      <point x="450" y="800" type="line"/>
+      <point x="400" y="850" type="line"/>
+    </contour>
+  </outline>
+</glyph>

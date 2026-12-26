@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Ugrave" format="2">
+  <advance width="730"/>
+  <unicode hex="00D9"/>
+  <outline>
+    <contour>
+      <point x="0" y="600" type="line"/>
+      <point x="0" y="196" type="line"/>
+      <point x="280" y="-23" type="line"/>
+      <point x="560" y="196" type="line"/>
+      <point x="560" y="600" type="line"/>
+      <point x="460" y="600" type="line"/>
+      <point x="460" y="244" type="line"/>
+      <point x="280" y="103" type="line"/>
+      <point x="100" y="244" type="line"/>
+      <point x="100" y="600" type="line"/>
+    </contour>
+    <contour>
+      <point x="152" y="892" type="line"/>
+      <point x="332" y="712" type="line"/>
+      <point x="388" y="768" type="line"/>
+      <point x="208" y="948" type="line"/>
+    </contour>
+  </outline>
+</glyph>

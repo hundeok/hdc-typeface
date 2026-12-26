@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="fi" format="2">
+  <advance width="830"/>
+  <unicode hex="FB01"/>
+  <outline>
+    <contour>
+      <point x="210" y="0" type="line"/>
+      <point x="210" y="807" type="line"/>
+      <point x="320" y="909" type="line"/>
+      <point x="440" y="798" type="line"/>
+      <point x="480" y="842" type="line"/>
+      <point x="320" y="991" type="line"/>
+      <point x="150" y="833" type="line"/>
+      <point x="150" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="20" y="520" type="line"/>
+      <point x="340" y="520" type="line"/>
+      <point x="340" y="580" type="line"/>
+      <point x="20" y="580" type="line"/>
+    </contour>
+    <contour>
+      <point x="490" y="600" type="line"/>
+      <point x="490" y="0" type="line"/>
+      <point x="550" y="0" type="line"/>
+      <point x="550" y="600" type="line"/>
+    </contour>
+  </outline>
+</glyph>

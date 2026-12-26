@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="dong" format="2">
+  <advance width="810"/>
+  <unicode hex="20AB"/>
+  <outline>
+    <contour>
+      <point x="79" y="40" type="line"/>
+      <point x="410" y="466" type="line"/>
+      <point x="576" y="27" type="line"/>
+      <point x="634" y="40" type="line"/>
+      <point x="431" y="574" type="line"/>
+      <point x="18" y="40" type="line"/>
+    </contour>
+    <contour>
+      <point x="756" y="1000" type="line"/>
+      <point x="552" y="40" type="line"/>
+      <point x="606" y="40" type="line"/>
+      <point x="810" y="1000" type="line"/>
+    </contour>
+    <contour>
+      <point x="530" y="753" type="line"/>
+      <point x="840" y="753" type="line"/>
+      <point x="852" y="807" type="line"/>
+      <point x="542" y="807" type="line"/>
+    </contour>
+    <contour>
+      <point x="5" y="-167" type="line"/>
+      <point x="545" y="-167" type="line"/>
+      <point x="556" y="-113" type="line"/>
+      <point x="16" y="-113" type="line"/>
+    </contour>
+  </outline>
+</glyph>

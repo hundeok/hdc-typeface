@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="uogonek" format="2">
+  <advance width="730"/>
+  <unicode hex="0173"/>
+  <outline>
+    <contour>
+      <point x="0" y="600" type="line"/>
+      <point x="0" y="196" type="line"/>
+      <point x="280" y="-23" type="line"/>
+      <point x="560" y="196" type="line"/>
+      <point x="560" y="600" type="line"/>
+      <point x="460" y="600" type="line"/>
+      <point x="460" y="244" type="line"/>
+      <point x="280" y="103" type="line"/>
+      <point x="100" y="244" type="line"/>
+      <point x="100" y="600" type="line"/>
+    </contour>
+    <contour>
+      <point x="448" y="21" type="line"/>
+      <point x="335" y="-156" type="line"/>
+      <point x="544" y="-254" type="line"/>
+      <point x="576" y="-186" type="line"/>
+      <point x="445" y="-124" type="line"/>
+      <point x="512" y="-21" type="line"/>
+    </contour>
+  </outline>
+</glyph>

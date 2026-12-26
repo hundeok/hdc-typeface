@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Tcommaaccent" format="2">
+  <advance width="605"/>
+  <unicode hex="021A"/>
+  <outline>
+    <contour>
+      <point x="132" y="880" type="line"/>
+      <point x="132" y="27" type="line"/>
+      <point x="344" y="-26" type="line"/>
+      <point x="376" y="106" type="line"/>
+      <point x="268" y="133" type="line"/>
+      <point x="268" y="880" type="line"/>
+    </contour>
+    <contour>
+      <point x="20" y="482" type="line"/>
+      <point x="400" y="482" type="line"/>
+      <point x="400" y="618" type="line"/>
+      <point x="20" y="618" type="line"/>
+    </contour>
+    <contour>
+      <point x="179" y="-82" type="line"/>
+      <point x="109" y="-242" type="line"/>
+      <point x="191" y="-278" type="line"/>
+      <point x="261" y="-118" type="line"/>
+    </contour>
+    <contour>
+      <point x="146" y="-120" type="line"/>
+      <point x="210" y="-184" type="line"/>
+      <point x="274" y="-120" type="line"/>
+      <point x="210" y="-56" type="line"/>
+    </contour>
+  </outline>
+</glyph>

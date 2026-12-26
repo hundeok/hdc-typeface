@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Ccaron" format="2">
+  <advance width="590"/>
+  <unicode hex="010C"/>
+  <outline>
+    <contour>
+      <point x="475" y="615" type="line"/>
+      <point x="93" y="300" type="line"/>
+      <point x="341" y="-15" type="line"/>
+      <point x="427" y="55" type="line"/>
+      <point x="234" y="300" type="line"/>
+      <point x="531" y="545" type="line"/>
+    </contour>
+    <contour>
+      <point x="226" y="874" type="line"/>
+      <point x="354" y="679" type="line"/>
+      <point x="566" y="874" type="line"/>
+      <point x="517" y="926" type="line"/>
+      <point x="380" y="801" type="line"/>
+      <point x="297" y="926" type="line"/>
+    </contour>
+  </outline>
+</glyph>

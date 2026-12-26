@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="uring" format="2">
+  <advance width="730"/>
+  <unicode hex="016F"/>
+  <outline>
+    <contour>
+      <point x="0" y="600" type="line"/>
+      <point x="0" y="196" type="line"/>
+      <point x="280" y="-23" type="line"/>
+      <point x="560" y="196" type="line"/>
+      <point x="560" y="600" type="line"/>
+      <point x="460" y="600" type="line"/>
+      <point x="460" y="244" type="line"/>
+      <point x="280" y="103" type="line"/>
+      <point x="100" y="244" type="line"/>
+      <point x="100" y="600" type="line"/>
+    </contour>
+    <contour>
+      <point x="132" y="820" type="line"/>
+      <point x="280" y="672" type="line"/>
+      <point x="428" y="820" type="line"/>
+      <point x="280" y="968" type="line"/>
+    </contour>
+    <contour>
+      <point x="280" y="872" type="line"/>
+      <point x="332" y="820" type="line"/>
+      <point x="280" y="768" type="line"/>
+      <point x="228" y="820" type="line"/>
+    </contour>
+  </outline>
+</glyph>

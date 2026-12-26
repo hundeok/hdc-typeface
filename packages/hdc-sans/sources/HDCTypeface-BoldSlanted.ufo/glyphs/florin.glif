@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="florin" format="2">
+  <advance width="685"/>
+  <unicode hex="0192"/>
+  <outline>
+    <contour>
+      <point x="248" y="-280" type="line"/>
+      <point x="476" y="790" type="line"/>
+      <point x="557" y="853" type="line"/>
+      <point x="599" y="794" type="line"/>
+      <point x="719" y="886" type="line"/>
+      <point x="607" y="1047" type="line"/>
+      <point x="353" y="850" type="line"/>
+      <point x="112" y="-280" type="line"/>
+    </contour>
+    <contour>
+      <point x="148" y="-228" type="line"/>
+      <point x="63" y="-288" type="line"/>
+      <point x="19" y="-232" type="line"/>
+      <point x="-98" y="-328" type="line"/>
+      <point x="16" y="-472" type="line"/>
+      <point x="213" y="-332" type="line"/>
+    </contour>
+    <contour>
+      <point x="164" y="489" type="line"/>
+      <point x="524" y="489" type="line"/>
+      <point x="546" y="591" type="line"/>
+      <point x="186" y="591" type="line"/>
+    </contour>
+  </outline>
+</glyph>
