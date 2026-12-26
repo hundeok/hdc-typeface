@@ -1,6 +1,6 @@
 {
   "system": "HDC Type System",
-  "version": "1.1.0",
+  "version": "1.0.0-complete",
   "foundry": "HDC Company",
   "website": "https://hdchq.com",
   "repository": "https://github.com/hundeok/hdc-typeface",
@@ -84,32 +84,42 @@
     {
       "pillar": 1,
       "id": "hdc-sans",
-      "status": "completed_v5.1",
-      "path": "packages/hdc-sans"
+      "version": "5.002",
+      "status": "completed",
+      "path": "packages/hdc-sans",
+      "summary": "2-axis Variable Font (wght 300-700, slnt -12..0) + 5 Statics + 6 UFO3 Masters (GF Latin Core 399 glyphs, Fontspector tech FAIL 0)"
     },
     {
       "pillar": 2,
       "id": "hdc-hangul",
-      "status": "completed_v1.1",
-      "path": "packages/hdc-hangul"
+      "version": "1.001",
+      "status": "completed",
+      "path": "packages/hdc-hangul",
+      "summary": "Geometric Hangul Display (KS X 1001 2,350 syllables + Jamo + Latin, Light/Regular/Bold)"
     },
     {
       "pillar": 3,
       "id": "hdc-mono",
-      "status": "planned",
-      "path": "packages/hdc-mono"
+      "version": "1.000",
+      "status": "completed",
+      "path": "packages/hdc-mono",
+      "summary": "Strict 640 UPM Coding Monospace (Variable wght 300-700 + 3 Statics + 24 calt Ligatures + Box Drawing)"
     },
     {
       "pillar": 4,
       "id": "hdc-stencil",
-      "status": "planned",
-      "path": "packages/hdc-stencil"
+      "version": "1.000",
+      "status": "completed",
+      "path": "packages/hdc-stencil",
+      "summary": "Boolean-derived HDC Stencil (laser/stamp bridge-safe) & HDC Inline (double-line display), Regular & Bold"
     },
     {
       "pillar": 5,
       "id": "hdc-icons",
-      "status": "planned",
-      "path": "packages/hdc-icons"
+      "version": "1.000",
+      "status": "completed",
+      "path": "packages/hdc-icons",
+      "summary": "108 Geometric Zero-Curve UI Icons (24x24 SVGs + 3-weight Icon Fonts U+E000..U+E06B + React TSX)"
     }
   ]
 }

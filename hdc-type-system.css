@@ -1,0 +1,98 @@
+/* ============================================================================
+ * HDC TYPE SYSTEM — UNIFIED MASTER STYLESHEET (v1.0 Complete)
+ * Single-import CSS for all 5 Pillars (Sans, Hangul, Mono, Stencil/Inline, Icons)
+ * ============================================================================ */
+
+/* Pillar 1: HDC Typeface (2-Axis Variable Font: wght 300-700, slnt -12..0) */
+@font-face {
+  font-family: 'HDC Typeface';
+  src: url('./packages/hdc-sans/fonts/variable/HDCTypeface[slnt,wght].woff2') format('woff2-variations'),
+       url('./packages/hdc-sans/fonts/variable/HDCTypeface[slnt,wght].woff2') format('woff2'),
+       url('./packages/hdc-sans/fonts/variable/HDCTypeface[slnt,wght].ttf') format('truetype');
+  font-weight: 300 700;
+  font-style: oblique 0deg 12deg;
+  font-display: swap;
+}
+
+/* Pillar 2: HDC Hangul Display (KS X 1001 2,350 Syllables · 3 Weights) */
+@font-face {
+  font-family: 'HDC Hangul Display';
+  src: url('./packages/hdc-hangul/fonts/woff2/HDCHangulDisplay-Light.woff2') format('woff2'),
+       url('./packages/hdc-hangul/fonts/ttf/HDCHangulDisplay-Light.ttf') format('truetype');
+  font-weight: 300; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'HDC Hangul Display';
+  src: url('./packages/hdc-hangul/fonts/woff2/HDCHangulDisplay-Regular.woff2') format('woff2'),
+       url('./packages/hdc-hangul/fonts/ttf/HDCHangulDisplay-Regular.ttf') format('truetype');
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'HDC Hangul Display';
+  src: url('./packages/hdc-hangul/fonts/woff2/HDCHangulDisplay-Bold.woff2') format('woff2'),
+       url('./packages/hdc-hangul/fonts/ttf/HDCHangulDisplay-Bold.ttf') format('truetype');
+  font-weight: 700; font-style: normal; font-display: swap;
+}
+
+/* Pillar 3: HDC Mono (Coding Monospace 640 UPM · Variable wght 300-700 · 24 Ligatures) */
+@font-face {
+  font-family: 'HDC Mono';
+  src: url('./packages/hdc-mono/fonts/variable/HDCMono[wght].woff2') format('woff2-variations'),
+       url('./packages/hdc-mono/fonts/variable/HDCMono[wght].woff2') format('woff2'),
+       url('./packages/hdc-mono/fonts/variable/HDCMono[wght].ttf') format('truetype');
+  font-weight: 300 700; font-style: normal; font-display: swap;
+}
+
+/* Pillar 4: HDC Stencil & HDC Inline (Display & Production Derivatives) */
+@font-face {
+  font-family: 'HDC Stencil';
+  src: url('./packages/hdc-stencil/fonts/woff2/HDCStencil-Regular.woff2') format('woff2'),
+       url('./packages/hdc-stencil/fonts/ttf/HDCStencil-Regular.ttf') format('truetype');
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'HDC Stencil';
+  src: url('./packages/hdc-stencil/fonts/woff2/HDCStencil-Bold.woff2') format('woff2'),
+       url('./packages/hdc-stencil/fonts/ttf/HDCStencil-Bold.ttf') format('truetype');
+  font-weight: 700; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'HDC Inline';
+  src: url('./packages/hdc-stencil/fonts/woff2/HDCInline-Regular.woff2') format('woff2'),
+       url('./packages/hdc-stencil/fonts/ttf/HDCInline-Regular.ttf') format('truetype');
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'HDC Inline';
+  src: url('./packages/hdc-stencil/fonts/woff2/HDCInline-Bold.woff2') format('woff2'),
+       url('./packages/hdc-stencil/fonts/ttf/HDCInline-Bold.ttf') format('truetype');
+  font-weight: 700; font-style: normal; font-display: swap;
+}
+
+/* Pillar 5: HDC Icons (108 Geometric Icons · 3 Weights · PUA U+E000..U+E06B) */
+@font-face {
+  font-family: 'HDC Icons';
+  src: url('./packages/hdc-icons/fonts/woff2/HDCIcons-Light.woff2') format('woff2'),
+       url('./packages/hdc-icons/fonts/ttf/HDCIcons-Light.ttf') format('truetype');
+  font-weight: 300; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'HDC Icons';
+  src: url('./packages/hdc-icons/fonts/woff2/HDCIcons-Regular.woff2') format('woff2'),
+       url('./packages/hdc-icons/fonts/ttf/HDCIcons-Regular.ttf') format('truetype');
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'HDC Icons';
+  src: url('./packages/hdc-icons/fonts/woff2/HDCIcons-Bold.woff2') format('woff2'),
+       url('./packages/hdc-icons/fonts/ttf/HDCIcons-Bold.ttf') format('truetype');
+  font-weight: 700; font-style: normal; font-display: swap;
+}
+
+/* Utility Classes */
+.hdc-sans    { font-family: 'HDC Typeface', 'HDC Hangul Display', sans-serif; font-kerning: normal; font-feature-settings: "kern" 1; }
+.hdc-hangul  { font-family: 'HDC Hangul Display', 'HDC Typeface', sans-serif; }
+.hdc-mono    { font-family: 'HDC Mono', ui-monospace, monospace; font-variant-ligatures: contextual; font-feature-settings: "calt" 1; }
+.hdc-stencil { font-family: 'HDC Stencil', sans-serif; }
+.hdc-inline  { font-family: 'HDC Inline', sans-serif; }
+.hdc-icon    { font-family: 'HDC Icons'; font-style: normal; display: inline-block; line-height: 1; vertical-align: middle; }

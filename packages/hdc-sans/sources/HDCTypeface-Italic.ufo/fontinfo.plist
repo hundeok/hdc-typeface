@@ -35,9 +35,9 @@
 	<key>openTypeNameManufacturerURL</key>
 	<string>https://hdchq.com</string>
 	<key>openTypeNameUniqueID</key>
-	<string>5.001;HDCC;HDCTypeface-Italic</string>
+	<string>5.002;HDCC;HDCTypeface-Italic</string>
 	<key>openTypeNameVersion</key>
-	<string>Version 5.001</string>
+	<string>Version 5.002</string>
 	<key>openTypeOS2CodePageRanges</key>
 	<array>
 		<integer>0</integer>
@@ -82,7 +82,7 @@
 	<key>versionMajor</key>
 	<integer>5</integer>
 	<key>versionMinor</key>
-	<integer>1</integer>
+	<integer>2</integer>
 	<key>xHeight</key>
 	<integer>600</integer>
 </dict>

@@ -1,0 +1,7 @@
+/* Pillar 4: HDC Stencil & HDC Inline (v1.0) */
+@font-face { font-family: 'HDC Stencil'; src: url('../fonts/woff2/HDCStencil-Regular.woff2') format('woff2'), url('../fonts/ttf/HDCStencil-Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'HDC Stencil'; src: url('../fonts/woff2/HDCStencil-Bold.woff2') format('woff2'), url('../fonts/ttf/HDCStencil-Bold.ttf') format('truetype'); font-weight: 700; font-display: swap; }
+@font-face { font-family: 'HDC Inline';  src: url('../fonts/woff2/HDCInline-Regular.woff2') format('woff2'), url('../fonts/ttf/HDCInline-Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'HDC Inline';  src: url('../fonts/woff2/HDCInline-Bold.woff2') format('woff2'), url('../fonts/ttf/HDCInline-Bold.ttf') format('truetype'); font-weight: 700; font-display: swap; }
+.hdc-stencil { font-family: 'HDC Stencil', sans-serif; }
+.hdc-inline  { font-family: 'HDC Inline', sans-serif; }

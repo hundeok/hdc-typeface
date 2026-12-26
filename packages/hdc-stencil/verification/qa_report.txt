@@ -1,0 +1,5 @@
+=== PILLAR 4: HDC STENCIL & HDC INLINE QA REPORT (v1.0) ===
+[HDCStencil-Regular] glyphs=87 | TTF=7,604B | WOFF2=3,664B
+[HDCStencil-Bold   ] glyphs=87 | TTF=7,504B | WOFF2=3,608B
+[HDCInline-Regular ] glyphs=87 | TTF=10,252B | WOFF2=5,044B
+[HDCInline-Bold    ] glyphs=87 | TTF=10,148B | WOFF2=4,960B

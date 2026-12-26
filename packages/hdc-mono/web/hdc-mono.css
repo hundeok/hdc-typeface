@@ -1,0 +1,15 @@
+/* HDC Mono v1.0 — Pillar 3 Coding Monospace + Geometric Ligatures */
+@font-face {
+  font-family: 'HDC Mono';
+  src: url('../fonts/variable/HDCMono[wght].woff2') format('woff2-variations'),
+       url('../fonts/variable/HDCMono[wght].woff2') format('woff2'),
+       url('../fonts/variable/HDCMono[wght].ttf') format('truetype');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+.hdc-mono {
+  font-family: 'HDC Mono', ui-monospace, monospace;
+  font-variant-ligatures: contextual;
+  font-feature-settings: "calt" 1;
+}

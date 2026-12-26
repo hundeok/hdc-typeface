@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>HDC Mono v1.0 — Coding Font &amp; Ligature Studio</title><link rel="stylesheet" href="hdc-mono.css">
+<style>
+*{box-sizing:border-box}body{margin:0;padding:36px 24px 80px;background:var(--bg,#0a0a0a);color:var(--fg,#f2f2f2);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;transition:.2s}
+body.light{--bg:#fff;--fg:#111;--muted:#666;--border:#e5e5e5;--card:#f6f6f6;--acc:#000}body:not(.light){--bg:#0a0a0a;--fg:#f2f2f2;--muted:#888;--border:#242424;--card:#111;--acc:#fff}
+.wrap{max-width:1100px;margin:0 auto}header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--border);padding-bottom:16px;margin-bottom:24px;flex-wrap:wrap;gap:12px}
+h1{font-size:13px;letter-spacing:.15em;text-transform:uppercase;margin:0;color:var(--muted);font-weight:500}
+.bar{display:flex;flex-wrap:wrap;gap:14px;align-items:center;background:var(--card);border:1px solid var(--border);padding:14px 18px;border-radius:8px;font-size:13px;margin-bottom:20px}
+button{background:transparent;color:var(--fg);border:1px solid var(--border);padding:6px 12px;border-radius:5px;cursor:pointer;font-size:12px}
+button.active{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+textarea{width:100%;min-height:320px;background:var(--card);color:var(--fg);border:1px solid var(--border);border-radius:8px;padding:24px;font-family:'HDC Mono',monospace;font-size:24px;line-height:1.65;outline:none;tab-size:2}
+.liga-on{font-feature-settings:"calt" 1;font-variant-ligatures:contextual}.liga-off{font-feature-settings:"calt" 0;font-variant-ligatures:none}
+.sec{font-size:11px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;margin:28px 0 10px}
+.grid{font-family:'HDC Mono',monospace;font-size:28px;line-height:1.8;background:var(--card);border:1px solid var(--border);padding:20px 24px;border-radius:8px;white-space:pre-wrap}
+</style></head><body><div class="wrap">
+<header><h1>HDC Type System · Pillar 3 · HDC Mono (640 UPM · Variable wght 300–700 · 24 Coding Ligatures)</h1><button id="th">Light Theme</button></header>
+<div class="bar">
+  <label>Weight <input type="range" id="wg" min="300" max="700" value="400"> <b id="wgv">400</b></label>
+  <label>Size <input type="range" id="sz" min="14" max="48" value="24"> <b id="szv">24px</b></label>
+  <button id="lg" class="active">Ligatures (calt): ON</button>
+</div>
+<textarea id="ed" class="liga-on" spellcheck="false">// hdc mono v1.0 — geometric coding font
+const build = (x: number) => x >= 0 && x !== 100;
+const pipe  = data |> filter(v => v <= 42) |> map(v => v * 2);
+
+if (status === "ok" || score != 0) {
+  console.log("0O o0 1lI | -> <- <-> => ==> <==");
+  return { id: "hdc::2026", price: "₩50,000", items: [1, 2, ...rest] };
+}</textarea>
+<div class="sec">All 24 Geometric Coding Ligatures</div>
+<div class="grid liga-on" id="lgbox">->  <-  <->  -->  <--  =>  ==>  <==  <=>
+==  ===  !=  !==  <=  >=  <>  |>  <|
+::  :=  ++  --  //  ...</div>
+</div><script>
+const ed=document.getElementById('ed'),lb=document.getElementById('lgbox');let on=true;
+function ap(){ed.style.fontWeight=wg.value;lb.style.fontWeight=wg.value;wgv.textContent=wg.value;ed.style.fontSize=sz.value+'px';szv.textContent=sz.value+'px';}
+wg.oninput=ap;sz.oninput=ap;
+lg.onclick=()=>{on=!on;lg.classList.toggle('active',on);lg.textContent='Ligatures (calt): '+(on?'ON':'OFF');ed.className=on?'liga-on':'liga-off';lb.className='grid '+(on?'liga-on':'liga-off');};
+th.onclick=()=>{document.body.classList.toggle('light');th.textContent=document.body.classList.contains('light')?'Dark Theme':'Light Theme';};
+ap();
+</script></body></html>

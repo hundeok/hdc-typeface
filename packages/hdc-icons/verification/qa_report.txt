@@ -1,0 +1,4 @@
+=== PILLAR 5: HDC ICONS QA REPORT (v1.0 · 108 ICONS) ===
+[Light  ] icons=108 (U+E000..U+E06B) | TTF=11,384B | WOFF2=4,660B
+[Regular] icons=108 (U+E000..U+E06B) | TTF=11,340B | WOFF2=4,600B
+[Bold   ] icons=108 (U+E000..U+E06B) | TTF=11,292B | WOFF2=4,660B

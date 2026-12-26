@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HDC Type System — Unified 5-Pillar Live Studio</title>
+<link rel="stylesheet" href="./hdc-type-system.css">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#060606;--fg:#f5f5f5;--muted:#888;--border:#222;--card:#0e0e0e}
+body.light{--bg:#ffffff;--fg:#0a0a0a;--muted:#666;--border:#e4e4e4;--card:#f7f7f7}
+body{margin:0;padding:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;transition:background .2s,color .2s}
+.wrap{max-width:1180px;margin:0 auto;padding:36px 24px 96px}
+header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--border);padding-bottom:18px;margin-bottom:24px;flex-wrap:wrap;gap:12px}
+.brand{display:flex;align-items:baseline;gap:14px}
+.brand-logo{font-family:'HDC Typeface',sans-serif;font-size:30px;font-weight:700;letter-spacing:.02em}
+.brand-sub{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+button{background:transparent;color:var(--fg);border:1px solid var(--border);padding:8px 14px;border-radius:6px;cursor:pointer;font-size:12px;letter-spacing:.04em;transition:.15s}
+button:hover{border-color:var(--fg)}
+button.active{background:var(--fg);color:var(--bg);border-color:var(--fg);font-weight:600}
+.panel{display:none}.panel.active{display:block}
+.bar{display:flex;flex-wrap:wrap;gap:16px;align-items:center;background:var(--card);border:1px solid var(--border);padding:14px 18px;border-radius:8px;font-size:12px;margin-bottom:18px}
+.bar label{display:flex;align-items:center;gap:8px;color:var(--muted)}
+.bar b{color:var(--fg);min-width:40px;font-family:'HDC Mono',monospace}
+textarea.stage{width:100%;min-height:220px;background:var(--card);color:var(--fg);border:1px solid var(--border);border-radius:8px;padding:34px 24px;outline:none;text-align:center;line-height:1.4;resize:vertical}
+textarea.code-stage{text-align:left;font-family:'HDC Mono',monospace;font-size:22px;line-height:1.65;min-height:300px;tab-size:2}
+.liga-on{font-variant-ligatures:contextual;font-feature-settings:"calt" 1}
+.liga-off{font-variant-ligatures:none;font-feature-settings:"calt" 0}
+.sec{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);margin:26px 0 10px}
+.card-box{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:20px 24px}
+.wf-row{display:flex;align-items:baseline;gap:18px;padding:6px 0;font-size:40px;font-family:'HDC Typeface',sans-serif}
+.wf-lbl{font-family:ui-monospace,monospace;font-size:11px;color:var(--muted);min-width:120px}
+.icon-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(122px,1fr));gap:10px}
+.icard{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:16px 8px 12px;text-align:center;cursor:pointer;transition:.15s}
+.icard:hover{border-color:var(--fg)}
+.icard svg{width:26px;height:26px;display:block;margin:0 auto 9px}
+.iname{font-size:10px;color:var(--muted);font-family:ui-monospace,monospace;word-break:break-all}
+input[type=text]{flex:1;min-width:200px;background:transparent;color:var(--fg);border:1px solid var(--border);padding:7px 12px;border-radius:5px;outline:none;font-size:13px}
+#toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--fg);color:var(--bg);padding:8px 16px;border-radius:6px;font-size:12px;opacity:0;pointer-events:none;transition:.2s;z-index:99}
+#toast.show{opacity:1}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <span class="brand-logo">hdc type system</span>
+      <span class="brand-sub">5-Pillar Unified Studio · v1.0 Complete</span>
+    </div>
+    <button id="th">Light Theme</button>
+  </header>
+
+  <div class="tabs">
+    <button class="tab active" data-p="p1">1 · HDC Sans (Variable)</button>
+    <button class="tab" data-p="p2">2 · HDC Hangul (2,350자)</button>
+    <button class="tab" data-p="p3">3 · HDC Mono (Coding)</button>
+    <button class="tab" data-p="p4">4 · Stencil &amp; Inline</button>
+    <button class="tab" data-p="p5">5 · HDC Icons (108)</button>
+  </div>
+
+  <!-- PILLAR 1 -->
+  <section id="p1" class="panel active">
+    <div class="bar">
+      <label>Weight <input type="range" id="s_wg" min="300" max="700" value="400"><b id="s_wgv">400</b></label>
+      <label>Slant <input type="range" id="s_sl" min="-12" max="0" step="0.5" value="0"><b id="s_slv">0°</b></label>
+      <label>Size <input type="range" id="s_sz" min="28" max="148" value="84"><b id="s_szv">84px</b></label>
+      <button id="s_anim">Animate Axes</button>
+    </div>
+    <textarea id="s_ed" class="stage hdc-sans" spellcheck="false">hdc company · café · ₩50,000</textarea>
+    <div class="sec">Continuous 2-Axis Interpolation Waterfall</div>
+    <div class="card-box">
+      <div class="wf-row" style="font-variation-settings:'wght' 300,'slnt' 0"><span class="wf-lbl">300 / 0°</span>hdc company · seoul · zürich</div>
+      <div class="wf-row" style="font-variation-settings:'wght' 500,'slnt' 0"><span class="wf-lbl">500 / 0°</span>hdc company · seoul · zürich</div>
+      <div class="wf-row" style="font-variation-settings:'wght' 700,'slnt' 0"><span class="wf-lbl">700 / 0°</span>hdc company · seoul · zürich</div>
+      <div class="wf-row" style="font-variation-settings:'wght' 500,'slnt' -12"><span class="wf-lbl">500 / -12°</span>hdc company · seoul · zürich</div>
+    </div>
+  </section>
+
+  <!-- PILLAR 2 -->
+  <section id="p2" class="panel">
+    <div class="bar">
+      <button class="h_wt" data-w="300">Light 300</button>
+      <button class="h_wt active" data-w="400">Regular 400</button>
+      <button class="h_wt" data-w="700">Bold 700</button>
+      <label>Size <input type="range" id="h_sz" min="28" max="132" value="68"><b id="h_szv">68px</b></label>
+    </div>
+    <textarea id="h_ed" class="stage hdc-hangul" style="font-size:68px" spellcheck="false">hdc company 서울 · 기하학 타이포그래피 2026</textarea>
+  </section>
+
+  <!-- PILLAR 3 -->
+  <section id="p3" class="panel">
+    <div class="bar">
+      <label>Weight <input type="range" id="m_wg" min="300" max="700" value="400"><b id="m_wgv">400</b></label>
+      <label>Size <input type="range" id="m_sz" min="14" max="42" value="22"><b id="m_szv">22px</b></label>
+      <button id="m_lg" class="active">Ligatures (calt): ON</button>
+    </div>
+    <textarea id="m_ed" class="stage code-stage liga-on" spellcheck="false">// hdc mono v1.0 — 640 upm geometric coding font
+const build = (x: number) => x >= 0 && x !== 100;
+const pipe  = data |> filter(v => v <= 42) |> map(v => v * 2);
+
+if (status === "ok" || score != 0) {
+  console.log("0O o0 1lI | -> <- <-> => ==> <==");
+  return { id: "hdc::2026", price: "₩50,000", items: [1, 2, ...rest] };
+}</textarea>
+  </section>
+
+  <!-- PILLAR 4 -->
+  <section id="p4" class="panel">
+    <div class="bar">
+      <button class="st_fm active" data-f="HDC Stencil">HDC Stencil</button>
+      <button class="st_fm" data-f="HDC Inline">HDC Inline</button>
+      <button class="st_wt active" data-w="400">Regular 400</button>
+      <button class="st_wt" data-w="700">Bold 700</button>
+      <label>Size <input type="range" id="st_sz" min="32" max="148" value="88"><b id="st_szv">88px</b></label>
+    </div>
+    <textarea id="st_ed" class="stage hdc-stencil" style="font-size:88px" spellcheck="false">hdc company · 0123456789 · ₩@©%8</textarea>
+  </section>
+
+  <!-- PILLAR 5 -->
+  <section id="p5" class="panel">
+    <div class="bar">
+      <input type="text" id="i_q" placeholder="Search 108 icons (click any icon to copy SVG)...">
+      <button class="i_sw" data-w="1.25">Light</button>
+      <button class="i_sw active" data-w="2">Regular</button>
+      <button class="i_sw" data-w="2.75">Bold</button>
+    </div>
+    <div id="i_grid" class="icon-grid"></div>
+  </section>
+</div>
+<div id="toast">Copied!</div>
+<script>
+// Tabs & Theme
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));
+  document.querySelectorAll('.panel').forEach(x=>x.classList.remove('active'));
+  b.classList.add('active');document.getElementById(b.dataset.p).classList.add('active');
+});
+th.onclick=()=>{document.body.classList.toggle('light');th.textContent=document.body.classList.contains('light')?'Dark Theme':'Light Theme';};
+
+// P1 Sans Variable
+let raf=null,t=0;
+function upP1(){s_ed.style.fontVariationSettings=`'wght' ${s_wg.value}, 'slnt' ${s_sl.value}`;s_wgv.textContent=s_wg.value;s_slv.textContent=s_sl.value+'°';s_ed.style.fontSize=s_sz.value+'px';s_szv.textContent=s_sz.value+'px';}
+[s_wg,s_sl,s_sz].forEach(el=>el.oninput=upP1);upP1();
+s_anim.onclick=()=>{if(raf){cancelAnimationFrame(raf);raf=null;s_anim.classList.remove('active');return;}s_anim.classList.add('active');(function loop(){t+=0.03;s_wg.value=Math.round(500+200*Math.sin(t));s_sl.value=(Math.sin(t*0.7)*6-6).toFixed(1);upP1();raf=requestAnimationFrame(loop);})();};
+
+// P2 Hangul
+document.querySelectorAll('.h_wt').forEach(b=>b.onclick=()=>{document.querySelectorAll('.h_wt').forEach(x=>x.classList.remove('active'));b.classList.add('active');h_ed.style.fontWeight=b.dataset.w;});
+h_sz.oninput=()=>{h_ed.style.fontSize=h_sz.value+'px';h_szv.textContent=h_sz.value+'px';};
+
+// P3 Mono
+let mOn=true;
+function upP3(){m_ed.style.fontWeight=m_wg.value;m_wgv.textContent=m_wg.value;m_ed.style.fontSize=m_sz.value+'px';m_szv.textContent=m_sz.value+'px';}
+[m_wg,m_sz].forEach(el=>el.oninput=upP3);upP3();
+m_lg.onclick=()=>{mOn=!mOn;m_lg.classList.toggle('active',mOn);m_lg.textContent='Ligatures (calt): '+(mOn?'ON':'OFF');m_ed.className='stage code-stage '+(mOn?'liga-on':'liga-off');};
+
+// P4 Stencil & Inline
+document.querySelectorAll('.st_fm').forEach(b=>b.onclick=()=>{document.querySelectorAll('.st_fm').forEach(x=>x.classList.remove('active'));b.classList.add('active');st_ed.style.fontFamily=`'${b.dataset.f}',sans-serif`;});
+document.querySelectorAll('.st_wt').forEach(b=>b.onclick=()=>{document.querySelectorAll('.st_wt').forEach(x=>x.classList.remove('active'));b.classList.add('active');st_ed.style.fontWeight=b.dataset.w;});
+st_sz.oninput=()=>{st_ed.style.fontSize=st_sz.value+'px';st_szv.textContent=st_sz.value+'px';};
+
+// P5 Icons
+const ICONS=[{"name": "alert-triangle", "svg": "<polygon points=\"12,3 21,19.5 3,19.5\"/>\n  <polyline points=\"12,9 12,14\"/>\n  <polygon points=\"12,15.7 13.3,17 12,18.3 10.7,17\" fill=\"currentColor\" stroke=\"none\"/>"}, {"name": "arrow-down-left", "svg": "<polyline points=\"18,6 6,18\"/>\n  <polyline points=\"6,8 6,18 16,18\"/>"}, {"name": "arrow-down", "svg": "<polyline points=\"12,4 12,20\"/>\n  <polyline points=\"5,13 12,20 19,13\"/>"}, {"name": "arrow-left", "svg": "<polyline points=\"20,12 4,12\"/>\n  <polyline points=\"11,5 4,12 11,19\"/>"}, {"name": "arrow-right", "svg": "<polyline points=\"4,12 20,12\"/>\n  <polyline points=\"13,5 20,12 13,19\"/>"}, {"name": "arrow-up-right", "svg": "<polyline points=\"6,18 18,6\"/>\n  <polyline points=\"8,6 18,6 18,16\"/>"}, {"name": "arrow-up", "svg": "<polyline points=\"12,20 12,4\"/>\n  <polyline points=\"5,11 12,4 19,11\"/>"}, {"name": "at-sign", "svg": "<polygon points=\"12,8.5 15.5,12 12,15.5 8.5,12\"/>\n  <polyline points=\"15.5,12 15.5,15.5 19.5,15.5 19.5,7.5 12,3.5 4.5,7.5 4.5,16.5 12,20.5 17,19\"/>"}, {"name": "bell-off", "svg": "<polyline points=\"6,16 6,10 12,4 18,10 18,16\"/>\n  <polyline points=\"4,16 20,16\"/>\n  <polyline points=\"4,4 20,20\"/>"}, {"name": "bell", "svg": "<polyline points=\"6,16 6,10 12,4 18,10 18,16\"/>\n  <polyline points=\"4,16 20,16\"/>\n  <polygon points=\"12,17.7 13.8,19.5 12,21.3 10.2,19.5\" fill=\"currentColor\" stroke=\"none\"/>"}, {"name": "bookmark", "svg": "<polygon points=\"6,4 18,4 18,20 12,15 6,20\"/>"}, {"name": "box", "svg": "<polygon points=\"12,3 20,7.5 20,16.5 12,21 4,16.5 4,7.5\"/>\n  <polyline points=\"4,7.5 12,12 20,7.5\"/>\n  <polyline points=\"12,12 12,21\"/>"}, {"name": "calendar", "svg": "<polygon points=\"4,5 20,5 20,20 4,20\"/>\n  <polyline points=\"4,10 20,10\"/>\n  <polyline points=\"8,3 8,6\"/>\n  <polyline points=\"16,3 16,6\"/>"}, {"name": "camera", "svg": "<polygon points=\"3,7 7,7 9,4 15,4 17,7 21,7 21,19 3,19\"/>\n  <polygon points=\"12,9.8 15.2,13 12,16.2 8.8,13\"/>"}, {"name": "chart-bar", "svg": "<polyline points=\"4,20 20,20\"/>\n  <polyline points=\"7,20 7,13\"/>\n  <polyline points=\"12,20 12,6\"/>\n  <polyline points=\"17,20 17,10\"/>"}, {"name": "chart-line", "svg": "<polyline points=\"4,4 4,20 20,20\"/>\n  <polyline points=\"6,15 11,10 15,13 20,6\"/>"}, {"name": "check-diamond", "svg": "<polygon points=\"12,2.5 21.5,12 12,21.5 2.5,12\"/>\n  <polyline points=\"8.5,12 11,14.5 15.5,9.5\"/>"}, {"name": "check", "svg": "<polyline points=\"4,12 10,18 20,6\"/>"}, {"name": "chevron-down", "svg": "<polyline points=\"5,9 12,16 19,9\"/>"}, {"name": "chevron-left", "svg": "<polyline points=\"15,5 8,12 15,19\"/>"}, {"name": "chevron-right", "svg": "<polyline points=\"9,5 16,12 9,19\"/>"}, {"name": "chevron-up", "svg": "<polyline points=\"5,15 12,8 19,15\"/>"}, {"name": "chevrons-left", "svg": "<polyline points=\"12,6 6,12 12,18\"/>\n  <polyline points=\"18,6 12,12 18,18\"/>"}, {"name": "chevrons-right", "svg": "<polyline points=\"6,6 12,12 6,18\"/>\n  <polyline points=\"12,6 18,12 12,18\"/>"}, {"name": "clipboard", "svg": "<polyline points=\"9,4 5,4 5,20 19,20 19,4 15,4\"/>\n  <polygon points=\"9,2.5 15,2.5 15,6 9,6\"/>"}, {"name": "clock", "svg": "<polygon points=\"8.304,3.2 15.696,3.2 20.8,8.304 20.8,15.696 15.696,20.8 8.304,20.8 3.2,15.696 3.2,8.304\"/>\n  <polyline points=\"12,7 12,12 16,14\"/>"}, {"name": "code", "svg": "<polyline points=\"8,7 3,12 8,17\"/>\n  <polyline points=\"16,7 21,12 16,17\"/>\n  <polyline points=\"14,5 10,19\"/>"}, {"name": "compass", "svg": "<polygon points=\"8.304,3.2 15.696,3.2 20.8,8.304 20.8,15.696 15.696,20.8 8.304,20.8 3.2,15.696 3.2,8.304\"/>\n  <polygon points=\"15.5,8.5 13.5,13.5 8.5,15.5 10.5,10.5\"/>"}, {"name": "copy", "svg": "<polygon points=\"9,9 20,9 20,20 9,20\"/>\n  <polyline points=\"15,9 15,4 4,4 4,15 9,15\"/>"}, {"name": "cpu", "svg": "<polygon points=\"7,7 17,7 17,17 7,17\"/>\n  <polyline points=\"9,3 9,7\"/>\n  <polyline points=\"15,3 15,7\"/>\n  <polyline points=\"9,17 9,21\"/>\n  <polyline points=\"15,17 15,21\"/>\n  <polyline points=\"3,9 7,9\"/>\n  <polyline points=\"3,15 7,15\"/>\n  <polyline points=\"17,9 21,9\"/>\n  <polyline points=\"17,15 21,15\"/>"}, {"name": "credit-card", "svg": "<polygon points=\"3,5 21,5 21,19 3,19\"/>\n  <polyline points=\"3,10 21,10\"/>\n  <polyline points=\"6,15 10,15\"/>"}, {"name": "database", "svg": "<polygon points=\"4,7 12,4 20,7 12,10\"/>\n  <polyline points=\"4,7 4,17 12,20 20,17 20,7\"/>\n  <polyline points=\"4,12 12,15 20,12\"/>"}, {"name": "download", "svg": "<polyline points=\"12,4 12,15\"/>\n  <polyline points=\"8,11 12,15 16,11\"/>\n  <polyline points=\"4,16 4,20 20,20 20,16\"/>"}, {"name": "edit", "svg": "<polygon points=\"4,20 5,15 16,4 20,8 9,19\"/>\n  <polyline points=\"13,7 17,11\"/>"}, {"name": "external-link", "svg": "<polyline points=\"14,4 20,4 20,10\"/>\n  <polyline points=\"11,13 20,4\"/>\n  <polyline points=\"18,14 18,20 4,20 4,6 10,6\"/>"}, {"name": "eye-off", "svg": "<polygon points=\"2.5,12 12,5.5 21.5,12 12,18.5\"/>\n  <polyline points=\"4,4 20,20\"/>"}, {"name": "eye", "svg": "<polygon points=\"2.5,12 12,5.5 21.5,12 12,18.5\"/>\n  <polygon points=\"12,9 15,12 12,15 9,12\"/>"}, {"name": "file-text", "svg": "<polygon points=\"5,3 14,3 19,8 19,21 5,21\"/>\n  <polyline points=\"14,3 14,8 19,8\"/>\n  <polyline points=\"8,13 16,13\"/>\n  <polyline points=\"8,17 14,17\"/>"}, {"name": "file", "svg": "<polygon points=\"5,3 14,3 19,8 19,21 5,21\"/>\n  <polyline points=\"14,3 14,8 19,8\"/>"}, {"name": "filter", "svg": "<polygon points=\"3,5 21,5 14,13 14,20 10,18 10,13\"/>"}, {"name": "flame", "svg": "<polygon points=\"12,3 18,11 17,17 12,21 7,17 6,11\"/>\n  <polygon points=\"12,11 14.5,15 12,18 9.5,15\"/>"}, {"name": "folder-open", "svg": "<polyline points=\"3,19 3,5 9,5 11,8 19,8 19,11\"/>\n  <polygon points=\"3,19 6,11 22,11 19,19\"/>"}, {"name": "folder", "svg": "<polygon points=\"3,5 10,5 12,8 21,8 21,19 3,19\"/>"}, {"name": "git-branch", "svg": "<polyline points=\"7,6 7,18\"/>\n  <polyline points=\"17,8 17,12 7,16\"/>\n  <polygon points=\"7,2.8 9.2,5 7,7.2 4.8,5\" fill=\"currentColor\" stroke=\"none\"/>\n  <polygon points=\"7,16.8 9.2,19 7,21.2 4.8,19\" fill=\"currentColor\" stroke=\"none\"/>\n  <polygon points=\"17,4.8 19.2,7 17,9.2 14.8,7\" fill=\"currentColor\" stroke=\"none\"/>"}, {"name": "git-commit", "svg": "<polyline points=\"3,12 8,12\"/>\n  <polyline points=\"16,12 21,12\"/>\n  <polygon points=\"12,8 16,12 12,16 8,12\"/>"}, {"name": "globe", "svg": "<polygon points=\"8.43,3.5 15.57,3.5 20.5,8.43 20.5,15.57 15.57,20.5 8.43,20.5 3.5,15.57 3.5,8.43\"/>\n  <polyline points=\"3.5,12 20.5,12\"/>\n  <polygon points=\"12,3.5 16,12 12,20.5 8,12\"/>"}, {"name": "grid", "svg": "<polygon points=\"3,3 10,3 10,10 3,10\"/>\n  <polygon points=\"14,3 21,3 21,10 14,10\"/>\n  <polygon points=\"3,14 10,14 10,21 3,21\"/>\n  <polygon points=\"14,14 21,14 21,21 14,21\"/>"}, {"name": "hash", "svg": "<polyline points=\"9,4 7,20\"/>\n  <polyline points=\"17,4 15,20\"/>\n  <polyline points=\"4,9 20,9\"/>\n  <polyline points=\"3,15 19,15\"/>"}, {"name": "heart", "svg": "<polygon points=\"12,20 4,11 4,7 8,4 12,8 16,4 20,7 20,11\"/>"}, {"name": "help-diamond", "svg": "<polygon points=\"12,2.5 21.5,12 12,21.5 2.5,12\"/>\n  <polyline points=\"9.5,9.5 12,7.5 14.5,9.5 12,12 12,14\"/>\n  <polygon points=\"12,15.5 13.3,16.8 12,18.1 10.7,16.8\" fill=\"currentColor\" stroke=\"none\"/>"}, {"name": "home", "svg": "<polyline points=\"3,11 12,3 21,11\"/>\n  <polyline points=\"5,10 5,20 19,20 19,10\"/>\n  <polyline points=\"10,20 10,14 14,14 14,20\"/>"}, {"name": "image", "svg": "<polygon points=\"3,4 21,4 21,20 3,20\"/>\n  <polyline points=\"3,16 9,10 14,15 17,12 21,16\"/>\n  <polygon points=\"8,7 9.5,8.5 8,10 6.5,8.5\" fill=\"currentColor\" stroke=\"none\"/>"}, {"name": "info", "svg": "<polygon points=\"12,2.5 21.5,12 12,21.5 2.5,12\"/>\n  <polyline points=\"12,11 12,16.5\"/>\n  <polygon points=\"12,6.5 13.3,7.8 12,9.1 10.7,7.8\" fill=\"currentColor\" stroke=\"none\"/>"}, {"name": "key", "svg": "<polygon points=\"8,7.8 12.2,12 8,16.2 3.8,12\"/>\n  <polyline points=\"12.2,12 21,12\"/>\n  <polyline points=\"17,12 17,16\"/>\n  <polyline points=\"20,12 20,15\"/>"}, {"name": "layers", "svg": "<polygon points=\"12,3 21,8 12,13 3,8\"/>\n  <polyline points=\"3,12.5 12,17.5 21,12.5\"/>\n  <polyline points=\"3,16.5 12,21.5 21,16.5\"/>"}, {"name": "link", "svg": "<polyline points=\"10,14 14,10\"/>\n  <polyline points=\"8,10 4,14 10,20 14,16\"/>\n  <polyline points=\"10,8 14,4 20,10 16,14\"/>"}, {"name": "list", "svg": "<polyline points=\"8,6 21,6\"/>\n  <polyline points=\"8,12 21,12\"/>\n  <polyline points=\"8,18 21,18\"/>\n  <polygon points=\"4,4.4 5.6,6 4,7.6 2.4,6\" fill=\"currentColor\" stroke=\"none\"/>\n  <polygon points=\"4,10.4 5.6,12 4,13.6 2.4,12\" fill=\"currentColor\" stroke=\"none\"/>\n  <polygon points=\"4,16.4 5.6,18 4,19.6 2.4,18\" fill=\"currentColor\" stroke=\"none\"/>"}, {"name": "lock", "svg": "<polygon points=\"5,10 19,10 19,20 5,20\"/>\n  <polyline points=\"8,10 8,6 12,3.5 16,6 16,10\"/>\n  <polygon points=\"12,13.5 13.5,15 12,16.5 10.5,15\" fill=\"currentColor\" stroke=\"none\"/>"}, {"name": "mail", "svg": "<polygon points=\"3,5 21,5 21,19 3,19\"/>\n  <polyline points=\"3,6 12,13 21,6\"/>"}, {"name": "map-pin", "svg": "<polygon points=\"12,21 5,12 5,8 12,3 19,8 19,12\"/>\n  <polygon points=\"12,7 14.5,9.5 12,12 9.5,9.5\"/>"}, {"name": "maximize", "svg": "<polyline points=\"4,9 4,4 9,4\"/>\n  <polyline points=\"15,4 20,4 20,9\"/>\n  <polyline points=\"20,15 20,20 15,20\"/>\n  <polyline points=\"9,20 4,20 4,15\"/>"}, {"name": "menu", "svg": "<polyline points=\"3,6 21,6\"/>\n  <polyline points=\"3,12 21,12\"/>\n  <polyline points=\"3,18 21,18\"/>"}, {"name": "message", "svg": "<polygon points=\"4,4 20,4 20,16 10,16 5,20 5,16 4,16\"/>"}, {"name": "mic", "svg": "<polygon points=\"9,4 15,4 15,12 12,15 9,12\"/>\n  <polyline points=\"6,11 6,13.5 12,18 18,13.5 18,11\"/>\n  <polyline points=\"12,18 12,21\"/>\n  <polyline points=\"8,21 16,21\"/>"}, {"name": "minimize", "svg": "<polyline points=\"9,4 9,9 4,9\"/>\n  <polyline points=\"15,4 15,9 20,9\"/>\n  <polyline points=\"20,15 15,15 15,20\"/>\n  <polyline points=\"4,15 9,15 9,20\"/>"}, {"name": "minus-diamond", "svg": "<polygon points=\"12,2.5 21.5,12 12,21.5 2.5,12\"/>\n  <polyline points=\"8,12 16,12\"/>"}, {"name": "minus", "svg": "<polyline points=\"4,12 20,12\"/>"}, {"name": "moon", "svg": "<polygon points=\"19,15 12,20 5,13 10,4 11,11 16,13\"/>"}, {"name": "music", "svg": "<polyline points=\"9,17 9,6 19,4 19,15\"/>\n  <polygon points=\"7,15.2 9.3,17.5 7,19.8 4.7,17.5\" fill=\"currentColor\" stroke=\"none\"/>\n  <polygon points=\"17,13.2 19.3,15.5 17,17.8 14.7,15.5\" fill=\"currentColor\" stroke=\"none\"/>"}, {"name": "package", "svg": "<polygon points=\"12,3 20,7.5 20,16.5 12,21 4,16.5 4,7.5\"/>\n  <polyline points=\"4,7.5 12,12 20,7.5\"/>\n  <polyline points=\"12,12 12,21\"/>\n  <polyline points=\"8,5.2 16,9.8\"/>"}, {"name": "pause", "svg": "<polygon points=\"6,5 10,5 10,19 6,19\"/>\n  <polygon points=\"14,5 18,5 18,19 14,19\"/>"}, {"name": "phone", "svg": "<polygon points=\"6,4 10,4 11,8.5 8.5,10.5 13.5,15.5 15.5,13 20,14 20,18 17,20 10,17 4,11 4,7\"/>"}, {"name": "play", "svg": "<polygon points=\"6,4 20,12 6,20\"/>"}, {"name": "plus-diamond", "svg": "<polygon points=\"12,2.5 21.5,12 12,21.5 2.5,12\"/>\n  <polyline points=\"12,8 12,16\"/>\n  <polyline points=\"8,12 16,12\"/>"}, {"name": "plus", "svg": "<polyline points=\"12,4 12,20\"/>\n  <polyline points=\"4,12 20,12\"/>"}, {"name": "redo", "svg": "<polyline points=\"15,7 20,11 15,15\"/>\n  <polyline points=\"20,11 8,11 4,15 8,19 13,19\"/>"}, {"name": "refresh", "svg": "<polyline points=\"19,12 12,5 5,12 12,19 17,14\"/>\n  <polyline points=\"15,5 19,5 19,9\"/>"}, {"name": "rss", "svg": "<polyline points=\"4,5 19,20\"/>\n  <polyline points=\"4,11 13,20\"/>\n  <polygon points=\"6,16 8,18 6,20 4,18\" fill=\"currentColor\" stroke=\"none\"/>"}, {"name": "search", "svg": "<polygon points=\"10.5,3.7 17.3,10.5 10.5,17.3 3.7,10.5\"/>\n  <polyline points=\"15.5,15.5 20.5,20.5\"/>"}, {"name": "send", "svg": "<polygon points=\"3,11 21,4 14,21 11,13\"/>\n  <polyline points=\"11,13 21,4\"/>"}, {"name": "server", "svg": "<polygon points=\"4,4 20,4 20,10.5 4,10.5\"/>\n  <polygon points=\"4,13.5 20,13.5 20,20 4,20\"/>\n  <polygon points=\"7.5,6.05 8.7,7.25 7.5,8.45 6.3,7.25\" fill=\"currentColor\" stroke=\"none\"/>\n  <polygon points=\"7.5,15.55 8.7,16.75 7.5,17.95 6.3,16.75\" fill=\"currentColor\" stroke=\"none\"/>"}, {"name": "settings", "svg": "<polygon points=\"8.85,4.5 15.15,4.5 19.5,8.85 19.5,15.15 15.15,19.5 8.85,19.5 4.5,15.15 4.5,8.85\"/>\n  <polygon points=\"12,9 15,12 12,15 9,12\"/>\n  <polyline points=\"12,2.5 12,4.5\"/>\n  <polyline points=\"12,19.5 12,21.5\"/>\n  <polyline points=\"2.5,12 4.5,12\"/>\n  <polyline points=\"19.5,12 21.5,12\"/>"}, {"name": "share", "svg": "<polyline points=\"16,6 7,12 16,18\"/>\n  <polygon points=\"17,3.3 19.2,5.5 17,7.7 14.8,5.5\" fill=\"currentColor\" stroke=\"none\"/>\n  <polygon points=\"6.5,9.8 8.7,12 6.5,14.2 4.3,12\" fill=\"currentColor\" stroke=\"none\"/>\n  <polygon points=\"17,16.3 19.2,18.5 17,20.7 14.8,18.5\" fill=\"currentColor\" stroke=\"none\"/>"}, {"name": "shield-check", "svg": "<polygon points=\"12,3 20,6 20,12 12,21 4,12 4,6\"/>\n  <polyline points=\"8.5,12 11,14.5 15.5,9.5\"/>"}, {"name": "shield", "svg": "<polygon points=\"12,3 20,6 20,12 12,21 4,12 4,6\"/>"}, {"name": "skip-back", "svg": "<polyline points=\"5,5 5,19\"/>\n  <polygon points=\"19,5 9,12 19,19\"/>"}, {"name": "skip-forward", "svg": "<polyline points=\"19,5 19,19\"/>\n  <polygon points=\"5,5 15,12 5,19\"/>"}, {"name": "sliders", "svg": "<polyline points=\"4,6 20,6\"/>\n  <polyline points=\"4,12 20,12\"/>\n  <polyline points=\"4,18 20,18\"/>\n  <polygon points=\"9,3.8 11.2,6 9,8.2 6.8,6\" fill=\"currentColor\" stroke=\"none\"/>\n  <polygon points=\"15,9.8 17.2,12 15,14.2 12.8,12\" fill=\"currentColor\" stroke=\"none\"/>\n  <polygon points=\"10,15.8 12.2,18 10,20.2 7.8,18\" fill=\"currentColor\" stroke=\"none\"/>"}, {"name": "star", "svg": "<polygon points=\"12,3 14.8,9.2 21,9.8 16.2,14 17.6,20.5 12,17 6.4,20.5 7.8,14 3,9.8 9.2,9.2\"/>"}, {"name": "stop", "svg": "<polygon points=\"6,6 18,6 18,18 6,18\"/>"}, {"name": "sun", "svg": "<polygon points=\"12,7.8 16.2,12 12,16.2 7.8,12\"/>\n  <polyline points=\"12,2.5 12,5\"/>\n  <polyline points=\"12,19 12,21.5\"/>\n  <polyline points=\"2.5,12 5,12\"/>\n  <polyline points=\"19,12 21.5,12\"/>\n  <polyline points=\"5.5,5.5 7.5,7.5\"/>\n  <polyline points=\"16.5,16.5 18.5,18.5\"/>\n  <polyline points=\"18.5,5.5 16.5,7.5\"/>\n  <polyline points=\"7.5,16.5 5.5,18.5\"/>"}, {"name": "tag", "svg": "<polygon points=\"3,12 3,4 11,4 20,13 12,21\"/>\n  <polygon points=\"7.5,7.1 8.9,8.5 7.5,9.9 6.1,8.5\" fill=\"currentColor\" stroke=\"none\"/>"}, {"name": "terminal", "svg": "<polygon points=\"3,4 21,4 21,20 3,20\"/>\n  <polyline points=\"7,9 10,12 7,15\"/>\n  <polyline points=\"12,15 17,15\"/>"}, {"name": "trash", "svg": "<polyline points=\"4,6 20,6\"/>\n  <polyline points=\"9,6 9,3.5 15,3.5 15,6\"/>\n  <polyline points=\"6,6 7,20 17,20 18,6\"/>\n  <polyline points=\"10,10 10,16\"/>\n  <polyline points=\"14,10 14,16\"/>"}, {"name": "trending-down", "svg": "<polyline points=\"3,7 9,13 13,9 21,17\"/>\n  <polyline points=\"15,17 21,17 21,11\"/>"}, {"name": "trending-up", "svg": "<polyline points=\"3,17 9,11 13,15 21,7\"/>\n  <polyline points=\"15,7 21,7 21,13\"/>"}, {"name": "undo", "svg": "<polyline points=\"9,7 4,11 9,15\"/>\n  <polyline points=\"4,11 16,11 20,15 16,19 11,19\"/>"}, {"name": "unlock", "svg": "<polygon points=\"5,10 19,10 19,20 5,20\"/>\n  <polyline points=\"8,10 8,6 12,3.5 16,6\"/>\n  <polygon points=\"12,13.5 13.5,15 12,16.5 10.5,15\" fill=\"currentColor\" stroke=\"none\"/>"}, {"name": "upload", "svg": "<polyline points=\"12,15 12,4\"/>\n  <polyline points=\"8,8 12,4 16,8\"/>\n  <polyline points=\"4,16 4,20 20,20 20,16\"/>"}, {"name": "user", "svg": "<polygon points=\"12,3.7 15.8,7.5 12,11.3 8.2,7.5\"/>\n  <polyline points=\"5,20 8,14.5 16,14.5 19,20\"/>"}, {"name": "users", "svg": "<polygon points=\"9.5,4.3 12.7,7.5 9.5,10.7 6.3,7.5\"/>\n  <polyline points=\"3.5,20 6,15 13,15 15.5,20\"/>\n  <polygon points=\"16.5,6 19,8.5 16.5,11 14,8.5\"/>\n  <polyline points=\"16,15 19,15 21,20\"/>"}, {"name": "video", "svg": "<polygon points=\"3,6 16,6 16,18 3,18\"/>\n  <polygon points=\"16,10 21,7 21,17 16,14\"/>"}, {"name": "volume-high", "svg": "<polygon points=\"4,9 8,9 13,5 13,19 8,15 4,15\"/>\n  <polyline points=\"16.5,8.5 19,12 16.5,15.5\"/>\n  <polyline points=\"19,6 22,12 19,18\"/>"}, {"name": "volume-mute", "svg": "<polygon points=\"4,9 8,9 13,5 13,19 8,15 4,15\"/>\n  <polyline points=\"16,9 21,15\"/>\n  <polyline points=\"21,9 16,15\"/>"}, {"name": "wallet", "svg": "<polygon points=\"3,5 21,5 21,19 3,19\"/>\n  <polygon points=\"15,10 21,10 21,14 15,14\"/>"}, {"name": "x-diamond", "svg": "<polygon points=\"12,2.5 21.5,12 12,21.5 2.5,12\"/>\n  <polyline points=\"9,9 15,15\"/>\n  <polyline points=\"15,9 9,15\"/>"}, {"name": "x", "svg": "<polyline points=\"5,5 19,19\"/>\n  <polyline points=\"19,5 5,19\"/>"}, {"name": "zap", "svg": "<polygon points=\"13,3 5,13 12,13 11,21 19,11 12,11\"/>"}];let iSw=2;
+function renI(){const q=i_q.value.toLowerCase();i_grid.innerHTML=ICONS.filter(x=>x.name.includes(q)).map(x=>`<div class="icard" onclick="cpI('${x.name}')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${iSw}" stroke-linecap="square" stroke-linejoin="miter">${x.svg}</svg><div class="iname">${x.name}</div></div>`).join('');}
+function cpI(n){const x=ICONS.find(i=>i.name===n);const s=`<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${iSw}" stroke-linecap="square" stroke-linejoin="miter">${x.svg}</svg>`;navigator.clipboard.writeText(s);toast.textContent='Copied '+n+'.svg';toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),1400);}
+i_q.oninput=renI;document.querySelectorAll('.i_sw').forEach(b=>b.onclick=()=>{document.querySelectorAll('.i_sw').forEach(x=>x.classList.remove('active'));b.classList.add('active');iSw=b.dataset.w;renI();});
+renI();
+</script>
+</body>
+</html>

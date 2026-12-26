@@ -1,0 +1,8 @@
+=== PILLAR 3: HDC MONO QA REPORT (v1.0) ===
+Cell Width    : 640 UPM (strict monospace, isFixedPitch=1, PANOSE bProportion=9)
+Variable TTF  : 21,560 bytes | WOFF2: 7,596 bytes
+Glyphs        : 156 (ASCII + Symbols + Box Drawing + 24 Coding Ligatures)
+GSUB Features : ['calt']
+Static [Light   300]: TTF=12,104B  WOFF2=4,336B
+Static [Regular 400]: TTF=12,104B  WOFF2=4,336B
+Static [Bold    700]: TTF=12,084B  WOFF2=4,360B
