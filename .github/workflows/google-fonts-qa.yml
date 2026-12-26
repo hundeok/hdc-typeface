@@ -17,27 +17,29 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Install gftools & fontbakery
-        run: |
-          python -m pip install --upgrade pip
-          pip install gftools "fontbakery[googlefonts]"
-
-      - name: Test gftools builder from UFO3 sources
-        working-directory: packages/hdc-sans/sources
+      - name: Run gftools builder in isolated venv
         continue-on-error: true
         run: |
-          gftools builder config.yaml
+          python -m venv .venv-gftools
+          .venv-gftools/bin/pip install --upgrade pip
+          .venv-gftools/bin/pip install gftools
+          .venv-gftools/bin/gftools builder packages/hdc-sans/sources/config.yaml
 
-      - name: Run fontbakery check-googlefonts on Variable TTF
+      - name: Run fontbakery check-googlefonts in isolated venv
         continue-on-error: true
         run: |
-          fontbakery check-googlefonts \
-            packages/hdc-sans/fonts/variable/HDCTypeface\[slnt,wght\].ttf \
-            --loglevel WARN \
+          python -m venv .venv-fb
+          .venv-fb/bin/pip install --upgrade pip
+          .venv-fb/bin/pip install "fontbakery[googlefonts]" "glyphsets<1.0"
+          .venv-fb/bin/fontbakery check-googlefonts \
+            "packages/hdc-sans/fonts/variable/HDCTypeface[slnt,wght].ttf" \
+            --loglevel FAIL \
             --succinct \
             --ghmarkdown fontbakery-report.md || true
           echo "=== FONTBAKERY SUMMARY ==="
-          cat fontbakery-report.md | head -n 200
+          if [ -f fontbakery-report.md ]; then
+            cat fontbakery-report.md | head -n 250
+          fi
 
       - name: Upload Fontbakery Report Artifact
         uses: actions/upload-artifact@v4
