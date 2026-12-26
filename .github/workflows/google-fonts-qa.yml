@@ -1,4 +1,4 @@
-name: Google Fonts QA (gftools + fontbakery)
+name: Google Fonts QA (gftools + fontspector)
 
 on:
   push:
@@ -17,33 +17,32 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Run gftools builder in isolated venv
+      - name: Run gftools builder from UFO3 + designspace
         continue-on-error: true
         run: |
-          python -m venv .venv-gftools
-          .venv-gftools/bin/pip install --upgrade pip
-          .venv-gftools/bin/pip install gftools
-          .venv-gftools/bin/gftools builder packages/hdc-sans/sources/config.yaml
+          pip install --upgrade pip
+          pip install gftools
+          gftools builder packages/hdc-sans/sources/config.yaml
 
-      - name: Run fontbakery check-googlefonts in isolated venv
+      - name: Install & Run Google Fonts Fontspector QA
         continue-on-error: true
         run: |
-          python -m venv .venv-fb
-          .venv-fb/bin/pip install --upgrade pip
-          .venv-fb/bin/pip install "fontbakery[googlefonts]" "glyphsets<1.0"
-          .venv-fb/bin/fontbakery check-googlefonts \
-            "packages/hdc-sans/fonts/variable/HDCTypeface[slnt,wght].ttf" \
+          URL=$(curl -s https://api.github.com/repos/fonttools/fontspector/releases/latest | grep -o 'https://[^"]*x86_64-unknown-linux-gnu\.tar\.xz' | head -n 1)
+          echo "Downloading Fontspector: $URL"
+          curl -sL "$URL" -o fontspector.tar.xz
+          tar -xf fontspector.tar.xz
+          BIN=$(find . -name fontspector -type f | head -n 1)
+          chmod +x "$BIN"
+          "$BIN" --profile googlefonts \
             --loglevel FAIL \
-            --succinct \
-            --ghmarkdown fontbakery-report.md || true
-          echo "=== FONTBAKERY SUMMARY ==="
-          if [ -f fontbakery-report.md ]; then
-            cat fontbakery-report.md | head -n 250
-          fi
+            --ghmarkdown fontspector-report.md \
+            "packages/hdc-sans/fonts/variable/HDCTypeface[slnt,wght].ttf" || true
+          echo "=== FONTSPECTOR REPORT ==="
+          cat fontspector-report.md || true
 
-      - name: Upload Fontbakery Report Artifact
+      - name: Upload Fontspector Report Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: fontbakery-report
-          path: fontbakery-report.md
+          name: fontspector-report
+          path: fontspector-report.md
           if-no-files-found: ignore
