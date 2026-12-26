@@ -29,8 +29,8 @@ jobs:
         run: |
           URL=$(curl -s https://api.github.com/repos/fonttools/fontspector/releases/latest | grep -o 'https://[^"]*x86_64-unknown-linux-gnu\.tar\.xz' | head -n 1)
           echo "Downloading Fontspector: $URL"
-          curl -sL "$URL" -o fontspector.tar.xz
-          tar -xf fontspector.tar.xz
+          curl -sL "$URL" -o fontspector.tar.gz
+          tar -xzf fontspector.tar.gz
           BIN=$(find . -name fontspector -type f | head -n 1)
           chmod +x "$BIN"
           "$BIN" --profile googlefonts \

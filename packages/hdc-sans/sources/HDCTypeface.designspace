@@ -27,19 +27,19 @@
         <dimension name="Weight" xvalue="700"/>
       </location>
     </source>
-    <source filename="HDCTypeface-LightSlanted.ufo" familyname="HDC Typeface" stylename="Light Slanted">
+    <source filename="HDCTypeface-LightItalic.ufo" familyname="HDC Typeface" stylename="Light Italic">
       <location>
         <dimension name="Slant" xvalue="-12"/>
         <dimension name="Weight" xvalue="300"/>
       </location>
     </source>
-    <source filename="HDCTypeface-RegularSlanted.ufo" familyname="HDC Typeface" stylename="Slanted">
+    <source filename="HDCTypeface-Italic.ufo" familyname="HDC Typeface" stylename="Italic">
       <location>
         <dimension name="Slant" xvalue="-12"/>
         <dimension name="Weight" xvalue="400"/>
       </location>
     </source>
-    <source filename="HDCTypeface-BoldSlanted.ufo" familyname="HDC Typeface" stylename="Bold Slanted">
+    <source filename="HDCTypeface-BoldItalic.ufo" familyname="HDC Typeface" stylename="Bold Italic">
       <location>
         <dimension name="Slant" xvalue="-12"/>
         <dimension name="Weight" xvalue="700"/>
@@ -47,61 +47,61 @@
     </source>
   </sources>
   <instances>
-    <instance filename="instance_ufo/HDCTypeface-Light.ufo" name="HDCTypeface-Light" familyname="HDC Typeface" stylename="Light" postscriptfontname="HDCTypeface-Light">
+    <instance name="HDCTypeface-Light" familyname="HDC Typeface" stylename="Light" filename="instance_ufo/HDCTypeface-Light.ufo" postscriptfontname="HDCTypeface-Light">
       <location>
         <dimension name="Slant" xvalue="0"/>
         <dimension name="Weight" xvalue="300"/>
       </location>
     </instance>
-    <instance filename="instance_ufo/HDCTypeface-Regular.ufo" name="HDCTypeface-Regular" familyname="HDC Typeface" stylename="Regular" postscriptfontname="HDCTypeface-Regular">
+    <instance name="HDCTypeface-Regular" familyname="HDC Typeface" stylename="Regular" filename="instance_ufo/HDCTypeface-Regular.ufo" postscriptfontname="HDCTypeface-Regular">
       <location>
         <dimension name="Slant" xvalue="0"/>
         <dimension name="Weight" xvalue="400"/>
       </location>
     </instance>
-    <instance filename="instance_ufo/HDCTypeface-Medium.ufo" name="HDCTypeface-Medium" familyname="HDC Typeface" stylename="Medium" postscriptfontname="HDCTypeface-Medium">
+    <instance name="HDCTypeface-Medium" familyname="HDC Typeface" stylename="Medium" filename="instance_ufo/HDCTypeface-Medium.ufo" postscriptfontname="HDCTypeface-Medium">
       <location>
         <dimension name="Slant" xvalue="0"/>
         <dimension name="Weight" xvalue="500"/>
       </location>
     </instance>
-    <instance filename="instance_ufo/HDCTypeface-SemiBold.ufo" name="HDCTypeface-SemiBold" familyname="HDC Typeface" stylename="SemiBold" postscriptfontname="HDCTypeface-SemiBold">
+    <instance name="HDCTypeface-SemiBold" familyname="HDC Typeface" stylename="SemiBold" filename="instance_ufo/HDCTypeface-SemiBold.ufo" postscriptfontname="HDCTypeface-SemiBold">
       <location>
         <dimension name="Slant" xvalue="0"/>
         <dimension name="Weight" xvalue="600"/>
       </location>
     </instance>
-    <instance filename="instance_ufo/HDCTypeface-Bold.ufo" name="HDCTypeface-Bold" familyname="HDC Typeface" stylename="Bold" postscriptfontname="HDCTypeface-Bold">
+    <instance name="HDCTypeface-Bold" familyname="HDC Typeface" stylename="Bold" filename="instance_ufo/HDCTypeface-Bold.ufo" postscriptfontname="HDCTypeface-Bold">
       <location>
         <dimension name="Slant" xvalue="0"/>
         <dimension name="Weight" xvalue="700"/>
       </location>
     </instance>
-    <instance filename="instance_ufo/HDCTypeface-LightSlanted.ufo" name="HDCTypeface-LightSlanted" familyname="HDC Typeface" stylename="Light Slanted" postscriptfontname="HDCTypeface-LightSlanted">
+    <instance name="HDCTypeface-LightItalic" familyname="HDC Typeface" stylename="Light Italic" filename="instance_ufo/HDCTypeface-LightItalic.ufo" postscriptfontname="HDCTypeface-LightItalic">
       <location>
         <dimension name="Slant" xvalue="-12"/>
         <dimension name="Weight" xvalue="300"/>
       </location>
     </instance>
-    <instance filename="instance_ufo/HDCTypeface-Slanted.ufo" name="HDCTypeface-Slanted" familyname="HDC Typeface" stylename="Slanted" postscriptfontname="HDCTypeface-Slanted">
+    <instance name="HDCTypeface-Italic" familyname="HDC Typeface" stylename="Italic" filename="instance_ufo/HDCTypeface-Italic.ufo" postscriptfontname="HDCTypeface-Italic">
       <location>
         <dimension name="Slant" xvalue="-12"/>
         <dimension name="Weight" xvalue="400"/>
       </location>
     </instance>
-    <instance filename="instance_ufo/HDCTypeface-MediumSlanted.ufo" name="HDCTypeface-MediumSlanted" familyname="HDC Typeface" stylename="Medium Slanted" postscriptfontname="HDCTypeface-MediumSlanted">
+    <instance name="HDCTypeface-MediumItalic" familyname="HDC Typeface" stylename="Medium Italic" filename="instance_ufo/HDCTypeface-MediumItalic.ufo" postscriptfontname="HDCTypeface-MediumItalic">
       <location>
         <dimension name="Slant" xvalue="-12"/>
         <dimension name="Weight" xvalue="500"/>
       </location>
     </instance>
-    <instance filename="instance_ufo/HDCTypeface-SemiBoldSlanted.ufo" name="HDCTypeface-SemiBoldSlanted" familyname="HDC Typeface" stylename="SemiBold Slanted" postscriptfontname="HDCTypeface-SemiBoldSlanted">
+    <instance name="HDCTypeface-SemiBoldItalic" familyname="HDC Typeface" stylename="SemiBold Italic" filename="instance_ufo/HDCTypeface-SemiBoldItalic.ufo" postscriptfontname="HDCTypeface-SemiBoldItalic">
       <location>
         <dimension name="Slant" xvalue="-12"/>
         <dimension name="Weight" xvalue="600"/>
       </location>
     </instance>
-    <instance filename="instance_ufo/HDCTypeface-BoldSlanted.ufo" name="HDCTypeface-BoldSlanted" familyname="HDC Typeface" stylename="Bold Slanted" postscriptfontname="HDCTypeface-BoldSlanted">
+    <instance name="HDCTypeface-BoldItalic" familyname="HDC Typeface" stylename="Bold Italic" filename="instance_ufo/HDCTypeface-BoldItalic.ufo" postscriptfontname="HDCTypeface-BoldItalic">
       <location>
         <dimension name="Slant" xvalue="-12"/>
         <dimension name="Weight" xvalue="700"/>

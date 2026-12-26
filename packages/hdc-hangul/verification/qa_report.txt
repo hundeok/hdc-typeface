@@ -1,0 +1,4 @@
+=== PILLAR 2: HDC HANGUL DISPLAY QA REPORT (v1.0) ===
+[Light  ] glyphs=2434 (KS Hangul=2,350 + Jamo + Latin) | TTF=314,136B | WOFF2=33,492B
+[Regular] glyphs=2434 (KS Hangul=2,350 + Jamo + Latin) | TTF=314,164B | WOFF2=33,844B
+[Bold   ] glyphs=2434 (KS Hangul=2,350 + Jamo + Latin) | TTF=314,208B | WOFF2=33,892B

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>HDC Hangul Display v1.0 — Live Tester</title><link rel="stylesheet" href="hdc-hangul.css">
+<style>
+*{box-sizing:border-box}body{margin:0;padding:40px 24px 80px;background:var(--bg,#000);color:var(--fg,#fff);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;transition:.2s}
+body.light{--bg:#fff;--fg:#000;--muted:#666;--border:#e5e5e5;--card:#f7f7f7}body:not(.light){--bg:#000;--fg:#fff;--muted:#888;--border:#242424;--card:#0c0c0c}
+.wrap{max-width:1120px;margin:0 auto}header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--border);padding-bottom:16px;margin-bottom:24px;flex-wrap:wrap;gap:12px}
+h1{font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin:0;color:var(--muted);font-weight:500}
+.bar,.presets{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:18px}.bar{background:var(--card);border:1px solid var(--border);padding:14px 18px;border-radius:8px;font-size:13px}
+button{background:transparent;color:var(--fg);border:1px solid var(--border);padding:6px 12px;border-radius:5px;cursor:pointer;font-size:12px}
+button.active{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+#preview{width:100%;min-height:220px;background:transparent;color:var(--fg);border:1px dashed var(--border);border-radius:8px;padding:36px 24px;font-family:'HDC Hangul Display',sans-serif;font-size:72px;line-height:1.45;outline:none;text-align:center}
+</style></head><body><div class="wrap">
+<header><h1>HDC Type System · Pillar 2 · HDC Hangul Display (KS 2,350 Syllables · 3 Weights)</h1><button id="th">Light Theme</button></header>
+<div class="bar">
+  <button class="wt" data-w="300">Light 300</button><button class="wt active" data-w="400">Regular 400</button><button class="wt" data-w="700">Bold 700</button>
+  <span>Size <input type="range" id="sz" min="24" max="150" value="72"> <b id="szv">72px</b></span>
+  <span>Tracking <input type="range" id="tr" min="-0.08" max="0.3" step="0.01" value="0"> <b id="trv">0em</b></span>
+</div>
+<textarea id="preview" spellcheck="false">hdc company 서울</textarea>
+<div class="presets">
+  <button onclick="st('hdc company 서울')">hdc company 서울</button>
+  <button onclick="st('다람쥐 헌 쳇바퀴에 타고파')">판그램</button>
+  <button onclick="st('기하학적 직선과 마름모의 질서 2026')">브랜드 슬로건</button>
+  <button onclick="st('뚫 · 끓 · 삶 · 넋 · 힣 · ₩50,000')">복잡한 받침 검수</button>
+</div>
+</div><script>
+const p=document.getElementById('preview');
+document.querySelectorAll('.wt').forEach(b=>b.onclick=()=>{document.querySelectorAll('.wt').forEach(x=>x.classList.remove('active'));b.classList.add('active');p.style.fontWeight=b.dataset.w;});
+sz.oninput=()=>{p.style.fontSize=sz.value+'px';szv.textContent=sz.value+'px';};
+tr.oninput=()=>{p.style.letterSpacing=tr.value+'em';trv.textContent=tr.value+'em';};
+th.onclick=()=>{document.body.classList.toggle('light');th.textContent=document.body.classList.contains('light')?'Dark Theme':'Light Theme';};
+function st(s){p.value=s;}
+</script></body></html>

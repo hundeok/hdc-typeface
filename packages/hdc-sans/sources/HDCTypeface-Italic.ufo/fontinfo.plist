@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>ascender</key>
+	<integer>1180</integer>
+	<key>capHeight</key>
+	<integer>1000</integer>
+	<key>copyright</key>
+	<string>Copyright 2026 The HDC Typeface Project Authors (https://github.com/hundeok/hdc-typeface)</string>
+	<key>descender</key>
+	<integer>-420</integer>
+	<key>familyName</key>
+	<string>HDC Typeface</string>
+	<key>italicAngle</key>
+	<integer>-12</integer>
+	<key>openTypeHeadCreated</key>
+	<string>2026/12/26 00:00:00</string>
+	<key>openTypeHheaAscender</key>
+	<integer>1180</integer>
+	<key>openTypeHheaDescender</key>
+	<integer>-420</integer>
+	<key>openTypeHheaLineGap</key>
+	<integer>0</integer>
+	<key>openTypeNameDesigner</key>
+	<string>HDC Company</string>
+	<key>openTypeNameDesignerURL</key>
+	<string>https://hdchq.com</string>
+	<key>openTypeNameLicense</key>
+	<string>This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org</string>
+	<key>openTypeNameLicenseURL</key>
+	<string>https://openfontlicense.org</string>
+	<key>openTypeNameManufacturer</key>
+	<string>HDC Company</string>
+	<key>openTypeNameManufacturerURL</key>
+	<string>https://hdchq.com</string>
+	<key>openTypeNameUniqueID</key>
+	<string>5.001;HDCC;HDCTypeface-Italic</string>
+	<key>openTypeNameVersion</key>
+	<string>Version 5.001</string>
+	<key>openTypeOS2CodePageRanges</key>
+	<array>
+		<integer>0</integer>
+		<integer>1</integer>
+	</array>
+	<key>openTypeOS2Selection</key>
+	<array>
+		<integer>7</integer>
+	</array>
+	<key>openTypeOS2TypoAscender</key>
+	<integer>1180</integer>
+	<key>openTypeOS2TypoDescender</key>
+	<integer>-420</integer>
+	<key>openTypeOS2TypoLineGap</key>
+	<integer>0</integer>
+	<key>openTypeOS2VendorID</key>
+	<string>HDCC</string>
+	<key>openTypeOS2WeightClass</key>
+	<integer>400</integer>
+	<key>openTypeOS2WidthClass</key>
+	<integer>5</integer>
+	<key>openTypeOS2WinAscent</key>
+	<integer>1380</integer>
+	<key>openTypeOS2WinDescent</key>
+	<integer>480</integer>
+	<key>postscriptFontName</key>
+	<string>HDCTypeface-Italic</string>
+	<key>postscriptFullName</key>
+	<string>HDC Typeface Italic</string>
+	<key>postscriptUnderlinePosition</key>
+	<integer>-140</integer>
+	<key>postscriptUnderlineThickness</key>
+	<integer>100</integer>
+	<key>postscriptWeightName</key>
+	<string>Italic</string>
+	<key>styleName</key>
+	<string>Italic</string>
+	<key>trademark</key>
+	<string>HDC Typeface is a trademark of HDC Company.</string>
+	<key>unitsPerEm</key>
+	<integer>1000</integer>
+	<key>versionMajor</key>
+	<integer>5</integer>
+	<key>versionMinor</key>
+	<integer>1</integer>
+	<key>xHeight</key>
+	<integer>600</integer>
+</dict>
+</plist>
